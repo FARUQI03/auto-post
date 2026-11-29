@@ -6,7 +6,7 @@ Akaun Threads Vitaliq berjalan dalam sistem yang sama dengan akaun Threads utama
 
 | Fail | Fungsi |
 |---|---|
-| `content/vitaliq/posts.json` | 21 post, 3 sehari (8:30 pagi, 1:00 tengah hari, 9:30 malam), 28 Nov hingga 4 Dis |
+| `content/vitaliq/posts.json` | 21 post, 3 sehari (8:30 pagi, 1:00 tengah hari, 9:30 malam), 30 Nov hingga 6 Dis |
 | `content/vitaliq/info.json` | Tempat isi **harga** dan **link order** |
 | `content/vitaliq/images/` | Tempat gambar (nama fail ikut senarai bawah) |
 
@@ -46,16 +46,16 @@ Post yang ada harga/link akan **tunggu** sampai info diisi. Post tanpa gambar ak
 
 | Fail | Tarikh | Idea gambar |
 |---|---|---|
-| `vq-02.jpg` | 28 Nov 1:00 tgh | Orang duduk bersila / silang kaki / depan laptop |
-| `vq-04.jpg` | 29 Nov 8:30 pg | Kaki atas sejadah, suasana tenang |
-| `vq-06.jpg` | 29 Nov 9:30 mlm | Gambar produk Vitaliq, bersih dan jelas |
-| `vq-08.jpg` | 30 Nov 1:00 tgh | Kad teks "Bila kebas perlu jumpa doktor" |
-| `vq-10.jpg` | 1 Dis 8:30 pg | Kalendar Disember / suasana pagi |
-| `vq-12.jpg` | 1 Dis 9:30 mlm | Produk Vitaliq + harga |
-| `vq-14.jpg` | 2 Dis 1:00 tgh | Orang regang tangan di meja office |
-| `vq-16.jpg` | 3 Dis 8:30 pg | Anak pegang tangan mak/ayah |
-| `vq-18.jpg` | 3 Dis 9:30 mlm | Produk Vitaliq / tangkap layar review sebenar customer (dengan izin) |
-| `vq-20.jpg` | 4 Dis 1:00 tgh | Produk Vitaliq dalam suasana rumah |
+| `vq-02.jpg` | 30 Nov 1:00 tgh | Orang duduk bersila / silang kaki / depan laptop |
+| `vq-04.jpg` | 1 Dis 8:30 pg | Kaki atas sejadah, suasana tenang |
+| `vq-06.jpg` | 1 Dis 9:30 mlm | Gambar produk Vitaliq, bersih dan jelas |
+| `vq-08.jpg` | 2 Dis 1:00 tgh | Kad teks "Bila kebas perlu jumpa doktor" |
+| `vq-10.jpg` | 3 Dis 8:30 pg | Kalendar Disember / suasana pagi |
+| `vq-12.jpg` | 3 Dis 9:30 mlm | Produk Vitaliq + harga |
+| `vq-14.jpg` | 4 Dis 1:00 tgh | Orang regang tangan di meja office |
+| `vq-16.jpg` | 5 Dis 8:30 pg | Anak pegang tangan mak/ayah |
+| `vq-18.jpg` | 5 Dis 9:30 mlm | Produk Vitaliq / tangkap layar review sebenar customer (dengan izin) |
+| `vq-20.jpg` | 6 Dis 1:00 tgh | Produk Vitaliq dalam suasana rumah |
 
 ## Peraturan kandungan kesihatan (penting, elak kena flag Meta / KKM)
 
