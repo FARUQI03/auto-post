@@ -6,11 +6,11 @@ Akaun @farzglobal guna sistem yang sama dengan akaun Threads lain, tapi fail dan
 
 | Fail | Fungsi |
 |---|---|
-| `content/farz/posts.json` | 5 post sehari (7:30 pg, 11:30 pg, 3:00 ptg, 8:00 mlm, 10:30 mlm), mula 28 Nov 2026, loghat Terengganu. Claude tamboh konten baru tiap minggu (tanpa had). |
+| `content/farz/posts.json` | 5 post sehari (7:30 pg, 11:30 pg, 3:00 ptg, 8:00 mlm, 10:30 mlm), mula 28 Nov 2026, Bahasa Melayu santai gaya KL (korang, kitorang, tak, dah). Claude tambah konten baru tiap minggu (tanpa had). |
 | `content/farz/images/` | Gambar kad FARZ (merah, hitam, putih), dijana dari medan `card` dalam posts.json oleh `tools/farz_cards.py` |
 | `content/farz/info.json` | Tempat isi info nanti (tarikh launch, link kedai) |
 
-Konten: loghat Terengganu. Promote brand FARZ (cerita brand, tanya warna/saiz/fit, teaser first drop) campur post random untuk tarik perhatian (sarapang, keropok lekor, musim tengkujuh, cuti Jumaat orang Ganu, tempat lepak). Tiada hashtag. Tiada harga, bahan kain atau tarikh launch direka, sebab belum confirm.
+Konten: Bahasa Melayu santai gaya KL (bukan loghat Terengganu lagi, ikut permintaan user 29 Nov 2026). Promote brand FARZ (cerita brand, tanya warna/saiz/fit, teaser first drop, gambar produk sebenar) campur post random untuk tarik perhatian. Hujung minggu Sabtu-Ahad. Tiada hashtag. Tiada harga, bahan kain atau tarikh launch direka.
 
 ## Langkah 1: Token Threads @farzglobal (10 minit)
 
