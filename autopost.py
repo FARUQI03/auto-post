@@ -38,7 +38,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -68,6 +68,13 @@ EXTRA_ACCOUNTS = [
         "image_optional": True,
         # Post yang terlepas lebih dari ni (jam) tak disiar, supaya tak keluar serentak.
         "max_late_hours": 6,
+        # Putaran harian tanpa tarikh tamat: setiap slot ambil post seterusnya dari pool.
+        "pool": VITALIQ_DIR / "pool.json",
+        "pool_start": "2026-11-30",
+        "pool_slots": {"07:00": "pagi", "08:30": "pagi", "10:00": "siang",
+                       "11:30": "siang", "13:00": "siang", "14:30": "siang",
+                       "16:00": "siang", "18:00": "siang", "20:30": "malam",
+                       "22:00": "malam"},
     },
     {
         "name": "farz",
@@ -254,6 +261,47 @@ def save_state(state):
     STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+MYT = timezone(timedelta(hours=8))
+
+
+def pool_posts(acc, now):
+    """Jana post maya untuk semalam & hari ini daripada pool (putaran tanpa henti).
+    pool.json = {"pagi": [...], "siang": [...], "malam": [...]}. Setiap kumpulan
+    berputar sendiri: slot ke-n kumpulan itu sejak pool_start ambil item n % saiz."""
+    pool = load_json(acc["pool"], {}) if acc.get("pool") else {}
+    if not pool:
+        return []
+    start = datetime.fromisoformat(acc["pool_start"]).date()
+    slots = acc["pool_slots"]  # {"07:00": "pagi", ...}
+    per_day = {}
+    for hm, grp in slots.items():
+        per_day[grp] = per_day.get(grp, 0) + 1
+    today = now.astimezone(MYT).date()
+    out = []
+    for day in (today - timedelta(days=1), today):
+        d = (day - start).days
+        if d < 0:
+            continue
+        seen = {}
+        for hm, grp in slots.items():
+            items = pool.get(grp) or []
+            k = seen.get(grp, 0)
+            seen[grp] = k + 1
+            if not items:
+                continue
+            item = items[(d * per_day[grp] + k) % len(items)]
+            h, m = map(int, hm.split(":"))
+            out.append({
+                "id": f"{day.isoformat()}-{hm.replace(':', '')}",
+                "pool_id": item.get("id"),
+                "publish_at": datetime(day.year, day.month, day.day, h, m,
+                                       tzinfo=MYT).isoformat(),
+                "images": item.get("images", []),
+                "caption": item["caption"],
+            })
+    return out
+
+
 def run_extra_account(acc, state, now, args):
     """Siar post akaun Threads tambahan (cth Vitaliq). Pulangkan bilangan gagal."""
     name = acc["name"]
@@ -269,7 +317,7 @@ def run_extra_account(acc, state, now, args):
             print(f"[{name}] token OK, akaun @{me.get('username')} (id {me.get('id')})")
         except Exception as e:  # noqa: BLE001
             print(f"[{name}] TOKEN GAGAL: {e}")
-    posts = load_json(acc["posts"], [])
+    posts = load_json(acc["posts"], []) + pool_posts(acc, now)
     info = {k: v for k, v in load_json(acc["info"], {}).items() if not k.startswith("_")}
     base = raw_base_url()
     image_base = f"{base}/{acc['images_url_path']}" if base else ""

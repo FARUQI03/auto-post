@@ -6,7 +6,8 @@ Akaun Threads Vitaliq berjalan dalam sistem yang sama dengan akaun Threads utama
 
 | Fail | Fungsi |
 |---|---|
-| `content/vitaliq/posts.json` | 21 post, 3 sehari (8:30 pagi, 1:00 tengah hari, 9:30 malam), 30 Nov hingga 6 Dis |
+| `content/vitaliq/pool.json` | ~90 post dalam putaran tanpa henti, 10 sehari (7:00, 8:30, 10:00, 11:30, 1:00, 2:30, 4:00, 6:00, 8:30 mlm, 10:00 mlm) bermula 30 Nov |
+| `content/vitaliq/posts.json` | Post bertarikh khas (pilihan, cth promo) |
 | `content/vitaliq/info.json` | Tempat isi **harga** dan **link order** |
 | `content/vitaliq/images/` | Tempat gambar (nama fail ikut senarai bawah) |
 
@@ -44,7 +45,7 @@ Post yang ada harga/link akan **tunggu** sampai info diisi. Post tanpa gambar ak
 
 ## Senarai gambar (1080x1350, JPG)
 
-| Fail | Tarikh | Idea gambar |
+| Fail | (dalam putaran) | Idea gambar |
 |---|---|---|
 | `vq-02.jpg` | 30 Nov 1:00 tgh | Orang duduk bersila / silang kaki / depan laptop |
 | `vq-04.jpg` | 1 Dis 8:30 pg | Kaki atas sejadah, suasana tenang |
