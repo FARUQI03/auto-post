@@ -262,6 +262,13 @@ def run_extra_account(acc, state, now, args):
         print(f"[{name}] token {acc['token_env']} belum diset, akaun ini dilangkau.")
         return 0
     user_id = os.getenv(acc["user_env"], "").strip() or "me"
+    if args.dry_run:  # semak token: pastikan ia akaun yang betul
+        try:
+            me = http("GET", f"{THREADS_GRAPH}/me",
+                      {"fields": "id,username", "access_token": token})
+            print(f"[{name}] token OK, akaun @{me.get('username')} (id {me.get('id')})")
+        except Exception as e:  # noqa: BLE001
+            print(f"[{name}] TOKEN GAGAL: {e}")
     posts = load_json(acc["posts"], [])
     info = {k: v for k, v in load_json(acc["info"], {}).items() if not k.startswith("_")}
     base = raw_base_url()
