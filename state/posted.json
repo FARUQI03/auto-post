@@ -558,5 +558,17 @@
   "vitaliq:2026-12-05-1000:threads": {
     "media_id": "18197479882396850",
     "posted_at": "2026-12-05T02:01:38.155734+00:00"
+  },
+  "th-52:threads": {
+    "media_id": "18110883994972514",
+    "posted_at": "2026-12-05T03:34:02.562318+00:00"
+  },
+  "vitaliq:2026-12-05-1130:threads": {
+    "media_id": "18114681731260899",
+    "posted_at": "2026-12-05T03:34:08.955599+00:00"
+  },
+  "farz:fz-32:threads": {
+    "error": "HTTP 400 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https:\\/\\/raw.githubusercontent.com\\/FARUQI03\\/auto-post\\/main\\/content\\/farz\\/images\\/fz-32.jpg.Please check the limitations section in our development document for more information: https:\\/\\/developers.facebook.com\\/docs\\/instagram-platform\\/instagram-gra",
+    "last_try": "2026-12-05T03:34:09.340782+00:00"
   }
 }
