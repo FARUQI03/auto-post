@@ -568,7 +568,7 @@
     "posted_at": "2026-12-05T03:34:08.955599+00:00"
   },
   "farz:fz-32:threads": {
-    "error": "HTTP 400 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https:\\/\\/raw.githubusercontent.com\\/FARUQI03\\/auto-post\\/main\\/content\\/farz\\/images\\/fz-32.jpg.Please check the limitations section in our development document for more information: https:\\/\\/developers.facebook.com\\/docs\\/instagram-platform\\/instagram-gra",
-    "last_try": "2026-12-05T03:34:09.340782+00:00"
+    "media_id": "17920340643515501",
+    "posted_at": "2026-12-05T03:38:27.198409+00:00"
   }
 }
