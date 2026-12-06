@@ -32,6 +32,7 @@ Guna:
 """
 import argparse
 import json
+import re
 import os
 import sys
 import time
@@ -169,17 +170,29 @@ def post_threads(post, user_id=None, token=None, image_base=None, text=None):
 
     video = post.get("video")
     if video:
+        urls = [video]
         if not video.startswith(("http://", "https://")):
             base = (image_base if image_base is not None else os.getenv("IMAGE_BASE_URL", "")).rstrip("/")
-            video = f"{base}/{urllib.parse.quote(video)}"
-        c = http("POST", f"{THREADS_GRAPH}/{user_id}/threads",
-                 {"media_type": "VIDEO", "video_url": video, "text": text,
-                  "access_token": token})
-        time.sleep(30)
-        wait_until_ready(THREADS_GRAPH, c["id"], token, "Threads video", tries=40, delay=10)
-        res = http("POST", f"{THREADS_GRAPH}/{user_id}/threads_publish",
-                   {"creation_id": c["id"], "access_token": token})
-        return res["id"]
+            urls = [f"{base}/{urllib.parse.quote(video)}"]
+            # raw.githubusercontent hantar video sebagai octet-stream; jsDelivr hantar video/mp4
+            m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)$", urls[0])
+            if m:
+                urls.insert(0, f"https://cdn.jsdelivr.net/gh/{m[1]}/{m[2]}@{m[3]}/{m[4]}")
+        last = None
+        for url in urls:
+            try:
+                c = http("POST", f"{THREADS_GRAPH}/{user_id}/threads",
+                         {"media_type": "VIDEO", "video_url": url, "text": text,
+                          "access_token": token})
+                time.sleep(30)
+                wait_until_ready(THREADS_GRAPH, c["id"], token, "Threads video", tries=40, delay=10)
+                res = http("POST", f"{THREADS_GRAPH}/{user_id}/threads_publish",
+                           {"creation_id": c["id"], "access_token": token})
+                return res["id"]
+            except RuntimeError as e:
+                last = e
+                print(f"video gagal dengan {url}: {e}", file=sys.stderr)
+        raise last
     if not images:
         c = http("POST", f"{THREADS_GRAPH}/{user_id}/threads",
                  {"media_type": "TEXT", "text": text, "access_token": token})
