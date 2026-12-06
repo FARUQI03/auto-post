@@ -1,5 +1,5 @@
 {
-  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item. Slot 18:00 ambil dari 'video' (1 video sehari).",
+  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item. 18 slot video sehari (6 setiap produk): video_vitaliq, video_kopi, video_seaoil. Kumpulan kosong dilangkau.",
   "pagi": [
     {
       "id": "vq-01",
@@ -674,7 +674,7 @@
       "images": []
     }
   ],
-  "video": [
+  "video_vitaliq": [
     {
       "id": "vqv-1032",
       "cat": "V",
@@ -724,5 +724,7 @@
       "images": [],
       "video": "vqv-1120.mp4"
     }
-  ]
+  ],
+  "video_kopi": [],
+  "video_seaoil": []
 }
