@@ -167,6 +167,19 @@ def post_threads(post, user_id=None, token=None, image_base=None, text=None):
     if len(text) > THREADS_MAX_CHARS:
         raise RuntimeError(f"Teks Threads {len(text)} aksara, had {THREADS_MAX_CHARS}.")
 
+    video = post.get("video")
+    if video:
+        if not video.startswith(("http://", "https://")):
+            base = (image_base if image_base is not None else os.getenv("IMAGE_BASE_URL", "")).rstrip("/")
+            video = f"{base}/{urllib.parse.quote(video)}"
+        c = http("POST", f"{THREADS_GRAPH}/{user_id}/threads",
+                 {"media_type": "VIDEO", "video_url": video, "text": text,
+                  "access_token": token})
+        time.sleep(30)
+        wait_until_ready(THREADS_GRAPH, c["id"], token, "Threads video", tries=40, delay=10)
+        res = http("POST", f"{THREADS_GRAPH}/{user_id}/threads_publish",
+                   {"creation_id": c["id"], "access_token": token})
+        return res["id"]
     if not images:
         c = http("POST", f"{THREADS_GRAPH}/{user_id}/threads",
                  {"media_type": "TEXT", "text": text, "access_token": token})
@@ -297,6 +310,7 @@ def pool_posts(acc, now):
                 "publish_at": datetime(day.year, day.month, day.day, h, m,
                                        tzinfo=MYT).isoformat(),
                 "images": item.get("images", []),
+                "video": item.get("video"),
                 "caption": item["caption"],
             })
     return out
@@ -350,8 +364,12 @@ def run_extra_account(acc, state, now, args):
                 continue
             print(f"{label} gambar belum ada, siar teks sahaja")
         post["images"] = have
+        vid = post.get("video")
+        if vid and not vid.startswith(("http://", "https://")) and not (acc["images_dir"] / vid).exists():
+            print(f"{label} video {vid} belum ada, siar tanpa video")
+            post["video"] = None
         if args.dry_run:
-            print(f"{label} AKAN DISIAR:\n{text}\ngambar: {have}\n")
+            print(f"{label} AKAN DISIAR:\n{text}\ngambar: {have} video: {post.get('video')}\n")
             continue
         try:
             media_id = post_threads(post, user_id, token, image_base, text)

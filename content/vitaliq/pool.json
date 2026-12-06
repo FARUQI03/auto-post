@@ -1,5 +1,5 @@
 {
-  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai.",
+  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item.",
   "pagi": [
     {
       "id": "vq-01",
@@ -20,6 +20,12 @@
       "images": [
         "vq-10.jpg"
       ]
+    },
+    {
+      "id": "p02",
+      "cat": "P",
+      "caption": "Selamat pagi! Secawan Kopi Latte Lebgul dulu sebelum mula hari ☕\n\nBadan yang selalu rasa lesu pagi-pagi, cuba tukar kopi pagi korang.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
     },
     {
       "id": "n024",
@@ -76,6 +82,12 @@
       "images": []
     },
     {
+      "id": "p14",
+      "cat": "P",
+      "caption": "Pagi ni dah ambil Vitaliq? Ramai customer kami ambil lepas sarapan, senang jadi rutin 😊\n\nYang belum cuba dan nak tanya dulu: WhatsApp {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n065",
       "cat": "R",
       "caption": "Pagi-pagi siapa dah kena 'kaki semut' masa turun katil? 🙋 Jangan terus berdiri, duduk tepi katil sekejap, gerak kaki dulu.",
@@ -110,6 +122,12 @@
       ]
     },
     {
+      "id": "p01",
+      "cat": "P",
+      "caption": "Petang-petang mata dah layu, kerja tak habis lagi 😴\n\nAku ganti kopi biasa dengan Kopi Latte Lebgul. Sedap macam latte kedai, dan rasa lebih segar nak sambung kerja.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n068",
       "cat": "C",
       "caption": "Sorang customer kongsi: sebelum ni nak buat kerja rumah pun susah sebab tangan kaki kebas. Lepas 3 kotak, dia kata dah boleh buat kerja rumah dengan lebih selesa.\n\nPengalaman setiap orang lain-lain. Testimoni penuh: t.me/testimonivitaliq",
@@ -134,7 +152,7 @@
     {
       "id": "vq-06",
       "cat": "S",
-      "caption": "Ramai tanya aku, Vitaliq ni apa sebenarnya.\n\nRingkas je: suplemen untuk bantu jaga kesihatan saraf. Bukan ubat, bukan magik. Untuk orang yang nak jaga dari dalam, sambil betulkan tabiat harian.\n\nNak tahu lebih, komen \"INFO\". Aku reply satu-satu.",
+      "caption": "Ramai tanya aku, Vitaliq ni apa sebenarnya.\n\nRingkas je: suplemen untuk bantu jaga kesihatan saraf. Bukan ubat, bukan magik. Untuk orang yang nak jaga dari dalam, sambil betulkan tabiat harian.\n\nNak tahu lebih, komen \"INFO\". Aku reply satu-satu.\n\nWhatsApp: {LINK_ORDER}",
       "images": [
         "vq-06.jpg"
       ]
@@ -143,6 +161,12 @@
       "id": "n069",
       "cat": "C",
       "caption": "Seorang makcik share, dia dah mula jogging balik selepas kotak kedua. Katanya kaki tak mencucuk macam dulu.\n\nItu pengalaman dia. Kami kongsi sebab dia sendiri izinkan 😊",
+      "images": []
+    },
+    {
+      "id": "p03",
+      "cat": "P",
+      "caption": "Siapa selalu rasa lesu, penat walaupun tak buat kerja berat? 🙋\n\nRamai customer kami minum Kopi Latte Lebgul untuk bantu rasa lebih bertenaga sepanjang hari. Rasa latte lembut, tak pahit sangat.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
@@ -178,6 +202,12 @@
       "images": []
     },
     {
+      "id": "p04",
+      "cat": "P",
+      "caption": "Kopi Latte Lebgul ni bukan kopi biasa.\n\nUntuk yang selalu lesu dan kurang tenaga, ia bantu badan rasa lebih segar. Bancuh air panas, siap. Senang bawa pergi office.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n072",
       "cat": "C",
       "caption": "Customer kerja ladang sawit, berdiri dan jalan seharian. Dia share tapak kaki rasa lebih elok, walaupun masih ada sikit sakit.\n\nKami suka testimoni jujur macam ni, tak lebih tak kurang.",
@@ -198,7 +228,7 @@
     {
       "id": "vq-12",
       "cat": "S",
-      "caption": "Untuk yang dah tanya harga:\n\nVitaliq {HARGA}.\n\nAku tak nak janji benda pelik-pelik. Ni suplemen, bukan ubat. Ia untuk yang nak bantu jaga kesihatan saraf secara konsisten, sambil jaga makan dan gerak badan.\n\nNak order atau tanya dulu: {LINK_ORDER}",
+      "caption": "Untuk yang dah tanya harga:\n\nHarga & promo terkini, WhatsApp je.\n\nAku tak nak janji benda pelik-pelik. Ni suplemen, bukan ubat. Ia untuk yang nak bantu jaga kesihatan saraf secara konsisten, sambil jaga makan dan gerak badan.\n\nNak order atau tanya dulu: {LINK_ORDER}",
       "images": [
         "vq-12.jpg"
       ]
@@ -207,6 +237,12 @@
       "id": "n073",
       "cat": "C",
       "caption": "\"Dari Jun ke Oktober\", seorang kakak share perubahan dia: kaki tak sakit macam dulu, kebas pun jauh berkurang, tidur lebih lena.\n\nPengalaman peribadi dia, setiap orang lain-lain.",
+      "images": []
+    },
+    {
+      "id": "p05",
+      "cat": "P",
+      "caption": "Mak ayah selalu mengadu cepat penat? Belikan Kopi Latte Lebgul.\n\nMinum pagi, rasa lebih bertenaga nak buat kerja rumah, jalan pagi, jaga cucu 😄\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
@@ -242,6 +278,12 @@
       "images": []
     },
     {
+      "id": "p07",
+      "cat": "P",
+      "caption": "Kebas, lenguh-lenguh lepas kerja seharian?\n\nSea Oil ni jenis spray. Spray je kat tempat yang lenguh, urut sikit. Tak payah sapu minyak sampai comot tangan 😄\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n075",
       "cat": "C",
       "caption": "Sorang customer kata: \"Seminggu minum, badan rasa lebih bertenaga sikit.\"\n\nTak janji semua orang sama. Tapi kalau nak baca pengalaman orang lain: t.me/testimonivitaliq",
@@ -262,7 +304,7 @@
     {
       "id": "vq-18",
       "cat": "S",
-      "caption": "Kalau korang dah pernah cuba Vitaliq, aku nak dengar pengalaman korang. Elok ke tak, cerita jujur kat komen.\n\nYang belum cuba, baca komen dulu, nilai sendiri. Aku lebih suka korang beli sebab yakin, bukan sebab terpaksa 😊",
+      "caption": "Kalau korang dah pernah cuba Vitaliq, aku nak dengar pengalaman korang. Elok ke tak, cerita jujur kat komen.\n\nYang belum cuba, baca komen dulu, nilai sendiri. Aku lebih suka korang beli sebab yakin, bukan sebab terpaksa 😊\n\nWhatsApp: {LINK_ORDER}",
       "images": [
         "vq-18.jpg"
       ]
@@ -271,6 +313,12 @@
       "id": "n076",
       "cat": "C",
       "caption": "Customer yang dulu aktif zumba dan hiking, sempat berhenti sebab kaki tak selesa. Sekarang dia share dah kembali aktif.\n\nCerita macam ni la yang buat kami terus buat kerja ni.",
+      "images": []
+    },
+    {
+      "id": "p09",
+      "cat": "P",
+      "caption": "Kenapa ramai suka Sea Oil?\n\n1. Spray, senang guna\n2. Kecil, muat dalam beg\n3. Boleh guna bila-bila: lepas kerja, lepas bersukan, lepas drive jauh\n\nUntuk yang selalu kebas dan lenguh-lenguh.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
@@ -304,6 +352,12 @@
       "images": []
     },
     {
+      "id": "p10",
+      "cat": "P",
+      "caption": "Driver, cikgu, mak-mak yang berdiri masak lama. Kaki lenguh tu biasa.\n\nSimpan Sea Oil dalam kereta atau beg. Lenguh datang, spray dan urut sekejap.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n078",
       "cat": "C",
       "caption": "Customer share, dia ambil setiap pagi lepas sarapan. Kebas kaki ada berkurang sikit, tapi belakang masih sakit bila jalan jauh. Dia tetap teruskan.\n\nKami hormat testimoni jujur, bukan semua cerita kena sempurna.",
@@ -324,7 +378,7 @@
     {
       "id": "vq-20",
       "cat": "S",
-      "caption": "Kenapa aku pilih kongsi pasal Vitaliq?\n\nSebab aku tengok ramai orang sekeliling hidup dengan kebas dan anggap benda tu normal.\n\nIa suplemen, bukan pengganti doktor. Tapi untuk yang nak mula jaga saraf dari sekarang, boleh cuba. {HARGA}.\n\nTanya dulu pun tak apa, DM je.",
+      "caption": "Kenapa aku pilih kongsi pasal Vitaliq?\n\nSebab aku tengok ramai orang sekeliling hidup dengan kebas dan anggap benda tu normal.\n\nIa suplemen, bukan pengganti doktor. Tapi untuk yang nak mula jaga saraf dari sekarang, boleh cuba. Harga & promo terkini kat WhatsApp.\n\nTanya dulu pun tak apa, DM je.\n\nWhatsApp: {LINK_ORDER}",
       "images": [
         "vq-20.jpg"
       ]
@@ -333,6 +387,12 @@
       "id": "n079",
       "cat": "C",
       "caption": "Seorang akak share: \"Kebas masih ada sikit, tapi rasa mencucuk dah takde, kaki pun rasa ringan.\"\n\nPerubahan kecil pun bermakna bila dah lama tanggung.",
+      "images": []
+    },
+    {
+      "id": "p11",
+      "cat": "P",
+      "caption": "Hadiah paling berguna untuk mak ayah bukan baju raya. Sea Oil spray untuk kaki tangan yang selalu lenguh 😄\n\nMurah, tapi mereka guna hari-hari.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
@@ -366,6 +426,12 @@
       "images": []
     },
     {
+      "id": "p12",
+      "cat": "P",
+      "caption": "Vitaliq untuk siapa?\n\nUntuk yang selalu kebas tangan kaki, dan nak jaga kesihatan saraf dari dalam. Ia suplemen, diambil secara konsisten bersama gaya hidup sihat.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "n082",
       "cat": "C",
       "caption": "Lepas habis sekotak, customer share kebas tangan dan kaki dia dah berkurang. Terus dia ambil 3 kotak untuk teruskan.\n\nPengalaman setiap orang berbeza. Testimoni: t.me/testimonivitaliq",
@@ -386,13 +452,19 @@
     {
       "id": "n084",
       "cat": "S",
-      "caption": "Kenapa kami selalu pesan ambil Vitaliq secara konsisten?\n\nSebab suplemen bukan suis lampu, petik terus terang. Badan perlukan masa. Ada customer rasa perubahan minggu pertama, ada yang kotak ke-4. Sabar dan konsisten.",
+      "caption": "Kenapa kami selalu pesan ambil Vitaliq secara konsisten?\n\nSebab suplemen bukan suis lampu, petik terus terang. Badan perlukan masa. Ada customer rasa perubahan minggu pertama, ada yang kotak ke-4. Sabar dan konsisten.\n\nWhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
       "id": "n083",
       "cat": "C",
       "caption": "Kami ada channel Telegram khas untuk testimoni customer sebenar. Lebih 150 gambar dan cerita.\n\nBaca dulu, nilai sendiri: t.me/testimonivitaliq",
+      "images": []
+    },
+    {
+      "id": "p13",
+      "cat": "P",
+      "caption": "Ramai customer Vitaliq ambil 3 kotak untuk bagi badan masa sesuaikan diri. Pengalaman setiap orang lain-lain, tapi yang konsisten biasanya lebih nampak perubahan.\n\nNak tahu pakej terkini: WhatsApp {LINK_ORDER}",
       "images": []
     },
     {
@@ -428,7 +500,7 @@
     {
       "id": "n085",
       "cat": "S",
-      "caption": "Vitaliq ni suplemen, bukan ubat.\n\nKami tak janji hilang terus. Yang kami boleh kongsi cuma pengalaman customer sebenar, dan pesan: kalau kebas teruk atau berpanjangan, jumpa doktor dulu.",
+      "caption": "Vitaliq ni suplemen, bukan ubat.\n\nKami tak janji hilang terus. Yang kami boleh kongsi cuma pengalaman customer sebenar, dan pesan: kalau kebas teruk atau berpanjangan, jumpa doktor dulu.\n\nWhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
@@ -452,19 +524,19 @@
     {
       "id": "n086",
       "cat": "S",
-      "caption": "Ramai tanya: boleh ambil bila?\n\nCustomer kami ramai ambil pagi lepas sarapan, senang nak ingat dan jadi rutin. DM kalau nak tanya lebih lanjut ya.",
+      "caption": "Ramai tanya: boleh ambil bila?\n\nCustomer kami ramai ambil pagi lepas sarapan, senang nak ingat dan jadi rutin. DM kalau nak tanya lebih lanjut ya.\n\nWhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
       "id": "n087",
       "cat": "S",
-      "caption": "Nak cuba Vitaliq tapi ragu-ragu? Normal.\n\nBaca dulu testimoni customer sebenar kat t.me/testimonivitaliq, tanya apa-apa soalan kat DM. Beli bila dah yakin.",
+      "caption": "Nak cuba Vitaliq tapi ragu-ragu? Normal.\n\nBaca dulu testimoni customer sebenar kat t.me/testimonivitaliq, tanya apa-apa soalan kat DM. Beli bila dah yakin.\n\nWhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
       "id": "n088",
       "cat": "S",
-      "caption": "Untuk anak-anak yang nak belikan untuk mak ayah:\n\nVitaliq {HARGA}.\n\nOrder: {LINK_ORDER}",
+      "caption": "Untuk anak-anak yang nak belikan untuk mak ayah:\n\nHarga & promo terkini, WhatsApp je.\n\nOrder: {LINK_ORDER}",
       "images": []
     },
     {
@@ -476,13 +548,25 @@
     {
       "id": "n090",
       "cat": "S",
-      "caption": "Soalan paling kerap: \"Berapa kotak patut ambil?\"\n\nRamai customer kami ambil 3 kotak sebab nak bagi masa badan sesuaikan diri. Tapi ikut bajet dan keselesaan masing-masing. DM, kita borak.",
+      "caption": "Soalan paling kerap: \"Berapa kotak patut ambil?\"\n\nRamai customer kami ambil 3 kotak sebab nak bagi masa badan sesuaikan diri. Tapi ikut bajet dan keselesaan masing-masing. DM, kita borak.\n\nWhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
       "id": "n091",
       "cat": "S",
-      "caption": "Gaya hidup + suplemen = kombinasi terbaik.\n\nVitaliq bantu dari dalam, tapi gerak badan, minum air dan makan seimbang tetap kena jalan. Tak ada jalan pintas 🙂",
+      "caption": "Gaya hidup + suplemen = kombinasi terbaik.\n\nVitaliq bantu dari dalam, tapi gerak badan, minum air dan makan seimbang tetap kena jalan. Tak ada jalan pintas 🙂\n\nWhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
+      "id": "p16",
+      "cat": "P",
+      "caption": "Combo yang ramai ambil:\n\n☕ Kopi Latte Lebgul untuk pagi yang lesu\n🧴 Sea Oil spray untuk lenguh-lenguh\n💊 Vitaliq untuk jaga saraf dari dalam\n\nWhatsApp untuk tanya pakej: {LINK_ORDER}",
+      "images": []
+    },
+    {
+      "id": "p17",
+      "cat": "P",
+      "caption": "Tak pasti produk mana sesuai untuk korang atau mak ayah?\n\nWhatsApp je, cerita masalah dia, kami cadangkan yang sesuai. Tak beli pun tak apa 😊\n\n{LINK_ORDER}",
       "images": []
     }
   ],
@@ -497,6 +581,12 @@
       "id": "n022",
       "cat": "T",
       "caption": "Tidur mengiring atas tangan sampai pagi, bangun tangan macam kayu 😅\n\nCuba letak bantal kecil bawah lengan atau peluk bantal panjang. Tangan tak tertindih, darah jalan elok.",
+      "images": []
+    },
+    {
+      "id": "p06",
+      "cat": "P",
+      "caption": "Esok kerja awal? Siapkan Kopi Latte Lebgul kat dapur malam ni, pagi esok tinggal bancuh ☕\n\nYang belum ada stok: WhatsApp {LINK_ORDER}",
       "images": []
     },
     {
@@ -530,6 +620,12 @@
       "images": []
     },
     {
+      "id": "p08",
+      "cat": "P",
+      "caption": "Sebelum tidur, spray Sea Oil kat kaki dan betis yang lenguh, urut perlahan.\n\nRutin 2 minit, badan rasa lebih selesa nak lelap.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
+      "images": []
+    },
+    {
       "id": "vq-21",
       "cat": "R",
       "caption": "Soalan santai:\n\nKalau satu hari tangan kaki korang tak kebas langsung, benda pertama nak buat apa?\n\nAku: tidur mengiring lama-lama, tak payah tukar sebelah tiap 10 minit 😂",
@@ -557,6 +653,12 @@
       "id": "n039",
       "cat": "T",
       "caption": "Penat sangat pun boleh buat badan rasa tak selesa, termasuk kebas-kebas.\n\nTidur cukup 7 jam. Bukan malas, tu servis badan namanya.",
+      "images": []
+    },
+    {
+      "id": "p15",
+      "cat": "P",
+      "caption": "Kebas tangan kaki sampai ganggu tidur?\n\nVitaliq ialah suplemen untuk bantu jaga kesihatan saraf. Ramai customer kami share tidur lebih lena selepas amalkan. Setiap orang lain-lain ya.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
       "images": []
     },
     {
