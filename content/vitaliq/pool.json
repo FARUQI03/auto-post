@@ -1,5 +1,5 @@
 {
-  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item.",
+  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item. Slot 18:00 ambil dari 'video' (1 video sehari).",
   "pagi": [
     {
       "id": "vq-01",
@@ -672,6 +672,57 @@
       "cat": "R",
       "caption": "Petang-petang macam ni, best minum teh sambil luruskan kaki. Korang tengah buat apa?",
       "images": []
+    }
+  ],
+  "video": [
+    {
+      "id": "vqv-1032",
+      "cat": "V",
+      "caption": "Apa sebenarnya dalam satu kotak Vitaliq? Tengok sampai habis 👀\n\nSuplemen untuk bantu jaga kesihatan saraf, untuk yang selalu kebas tangan kaki.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1032.mp4"
+    },
+    {
+      "id": "vqv-1085",
+      "cat": "V",
+      "caption": "Kebas sampai tidur malam pun tak lena? Dengar pengalaman dia dalam video ni.\n\nPengalaman setiap orang lain-lain ya.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1085.mp4"
+    },
+    {
+      "id": "vqv-1086",
+      "cat": "V",
+      "caption": "Satu sachet Vitaliq, apa yang ada dalam tu? Gabungan vitamin, omega dan herba.\n\nAmbil secara konsisten, bersama gaya hidup sihat.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1086.mp4"
+    },
+    {
+      "id": "vqv-1088",
+      "cat": "V",
+      "caption": "\"Rasa macam lemau, tak larat...\" Siapa pernah rasa macam ni? 🙋\n\nDengar cerita dia dengan Vitaliq.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1088.mp4"
+    },
+    {
+      "id": "vqv-1090",
+      "cat": "V",
+      "caption": "Mencucuk, panas, kebas. Kalau korang selalu rasa tiga-tiga ni, video ni untuk korang.\n\nVitaliq, suplemen untuk bantu jaga saraf dari dalam.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1090.mp4"
+    },
+    {
+      "id": "vqv-1116",
+      "cat": "V",
+      "caption": "Mama dia selalu mengadu kebas. Ni cerita dia lepas habis kotak Vitaliq.\n\nSetiap badan lain-lain, tapi yang konsisten biasanya nampak beza.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1116.mp4"
+    },
+    {
+      "id": "vqv-1120",
+      "cat": "V",
+      "caption": "\"Rasa semut-semut kat kaki tu dah kurang.\" Pengalaman sebenar, tengok sampai habis.\n\nPengalaman setiap orang berbeza ya.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
+      "images": [],
+      "video": "vqv-1120.mp4"
     }
   ]
 }

@@ -73,7 +73,7 @@ EXTRA_ACCOUNTS = [
         "pool_start": "2026-11-30",
         "pool_slots": {"07:00": "pagi", "08:30": "pagi", "10:00": "siang",
                        "11:30": "siang", "13:00": "siang", "14:30": "siang",
-                       "16:00": "siang", "18:00": "siang", "20:30": "malam",
+                       "16:00": "siang", "18:00": "video", "20:30": "malam",
                        "22:00": "malam"},
     },
     {
