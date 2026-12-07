@@ -1,6 +1,6 @@
 {
   "_nota": "Isi harga dan link order di sini. Post yang guna {HARGA} atau {LINK_ORDER} akan tunggu sampai ruang ini diisi.",
   "HARGA": "",
-  "LINK_ORDER": "wa.me/601133281751",
-  "WHATSAPP": "wa.me/601133281751"
+  "LINK_ORDER": "https://wa.me/601133281751?text=Saya%20nak%20order",
+  "WHATSAPP": "https://wa.me/601133281751?text=Saya%20nak%20order"
 }
