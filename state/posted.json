@@ -1472,8 +1472,8 @@
     "posted_at": "2026-12-14T03:33:20.108285+00:00"
   },
   "vitaliq:2026-12-14-1250:threads": {
-    "error": "HTTP 500 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AcFtIK-6qKbDzpuU6nrvFhl\"}}",
-    "last_try": "2026-12-14T06:14:40.761257+00:00"
+    "error": "Threads video: container gagal diproses: {'id': '18116520314200590', 'status': 'ERROR', 'error_message': 'UNKNOWN'}",
+    "last_try": "2026-12-14T06:22:44.151718+00:00"
   },
   "vitaliq:2026-12-14-1300:threads": {
     "media_id": "17884802934632910",
