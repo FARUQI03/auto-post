@@ -1472,11 +1472,11 @@
     "posted_at": "2026-12-14T03:33:20.108285+00:00"
   },
   "vitaliq:2026-12-14-1250:threads": {
-    "error": "HTTP 500 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AnTEPHzNsvYlKdj5zWK63mq\"}}",
-    "last_try": "2026-12-14T06:10:25.202916+00:00"
+    "error": "HTTP 500 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AcFtIK-6qKbDzpuU6nrvFhl\"}}",
+    "last_try": "2026-12-14T06:14:40.761257+00:00"
   },
   "vitaliq:2026-12-14-1300:threads": {
-    "error": "HTTP 500 https://graph.threads.net/v1.0/me/threads_publish: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Apgrk62RZh8KpbKRA9ngEid\"}}",
-    "last_try": "2026-12-14T06:10:31.500167+00:00"
+    "media_id": "17884802934632910",
+    "posted_at": "2026-12-14T06:14:54.499286+00:00"
   }
 }
