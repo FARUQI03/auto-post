@@ -1470,5 +1470,9 @@
   "farz:fz-77:threads": {
     "media_id": "18226363852342698",
     "posted_at": "2026-12-14T03:33:20.108285+00:00"
+  },
+  "vitaliq:2026-12-14-1250:threads": {
+    "error": "HTTP 500 https://graph.threads.net/v1.0/me/threads: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AavX5J76LRzl6LCib5e_rDb\"}}",
+    "last_try": "2026-12-14T04:53:48.421616+00:00"
   }
 }
