@@ -1,5 +1,7 @@
 # Panduan Auto Post Threads FARZ (@farzglobal)
 
+> **15 Dis 2026: POST TEKS SAHAJA.** User tak nak post gambar/kad lagi. `images` mesti `[]`, jangan tambah `card`, jangan jalankan tools/farz_cards.py. autopost.py pun abaikan gambar untuk akaun ni (`text_only`).
+
 Akaun @farzglobal guna sistem yang sama dengan akaun Threads lain, tapi fail dan token dia berasingan.
 
 ## Apa yang dah siap

@@ -47,6 +47,8 @@ POSTS_FILE = ROOT / "content" / "posts.json"
 STATE_FILE = ROOT / "state" / "posted.json"
 # Platform yang dihentikan sementara (post dia tak disiar sampai dibuang dari senarai ni)
 PAUSED_PLATFORMS = {"instagram"}
+# Platform yang siar teks sahaja (gambar dalam posts.json diabaikan). User minta 15 Dis 2026.
+TEXT_ONLY_PLATFORMS = {"threads"}
 
 GRAPH_VERSION = os.getenv("GRAPH_VERSION", "v23.0")
 # graph.facebook.com (Facebook Login) atau graph.instagram.com (Instagram Login)
@@ -113,6 +115,7 @@ EXTRA_ACCOUNTS = [
         "user_env": "THREADS_FARZ_USER_ID",
         "image_optional": True,
         "max_late_hours": 6,
+        "text_only": True,  # user minta 15 Dis 2026: tiada post gambar
     },
 ]
 
@@ -402,7 +405,7 @@ def run_extra_account(acc, state, now, args):
                 print(f"{label} MENUNGGU GAMBAR (dilangkau)")
                 continue
             print(f"{label} gambar belum ada, siar teks sahaja")
-        post["images"] = have
+        post["images"] = [] if acc.get("text_only") else have
         vid = post.get("video")
         if vid and not vid.startswith(("http://", "https://")) and not (acc["images_dir"] / vid).exists():
             print(f"{label} video {vid} belum ada, siar tanpa video")
@@ -448,7 +451,8 @@ def main():
             if state.get(key, {}).get("media_id"):
                 continue
             label = f"[{pid} -> {platform}]"
-            missing = [i for i in post.get("images", [])
+            send = dict(post, images=[]) if platform in TEXT_ONLY_PLATFORMS else post
+            missing = [i for i in send.get("images", [])
                        if not i.startswith(("http://", "https://"))
                        and not (ROOT / "content" / "images" / i).exists()]
             if missing:
@@ -456,10 +460,10 @@ def main():
                 continue
             if args.dry_run:
                 print(f"{label} AKAN DISIAR:\n{build_caption(post, platform)}\n"
-                      f"gambar: {post.get('images', [])}\n")
+                      f"gambar: {send.get('images', [])}\n")
                 continue
             try:
-                media_id = PUBLISHERS[platform](post)
+                media_id = PUBLISHERS[platform](send)
                 state[key] = {"media_id": media_id,
                               "posted_at": datetime.now(timezone.utc).isoformat()}
                 print(f"{label} BERJAYA, media id {media_id}")
