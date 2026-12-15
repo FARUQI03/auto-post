@@ -1159,20 +1159,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-87.jpg"
-    ],
-    "caption": "Kenapa tshirt plain ada yang RM15, ada yang RM80?\n\n1. Kain: tebal nipis, jenis kapas\n2. Jahitan: kemas ke tak\n3. Cutting: ikut badan ke tak\n\nTak semua yang mahal tu elok. Tapi yang murah sangat, ada sebab dia murah.",
-    "card": {
-      "kind": "list",
-      "kicker": "CAKAP BETUL",
-      "title": "Kenapa harga tshirt plain beza-beza?",
-      "items": [
-        "Kain: tebal, nipis, jenis kapas",
-        "Jahitan: kemas ke tak",
-        "Cutting: ikut badan ke tak"
-      ]
-    }
+    "images": [],
+    "caption": "Soalan jujur.\n\nKorang beli baju sebab rupa dia, atau sebab rasa dia bila pakai?\n\nFARZ dibuat untuk yang kedua.\n\nBuilt for comfort. Designed to move."
   },
   {
     "id": "fz-88",
@@ -1189,15 +1177,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-89.jpg"
-    ],
-    "caption": "Baju elok tak semestinya mahal. Tapi baju elok memang tak murah sangat.\n\nBagi korang, berapa harga tshirt yang korang rasa berbaloi?",
-    "card": {
-      "kind": "quote",
-      "kicker": "PENDAPAT KITORANG",
-      "title": "Elok tak semestinya mahal."
-    }
+    "images": [],
+    "caption": "Kalau boleh pakai SATU jenis baju je seumur hidup, korang pilih apa?\n\nTshirt, hoodie, kemeja, baju Melayu?\n\nJawab jujur 👇"
   },
   {
     "id": "fz-90",
@@ -1223,16 +1204,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-92.jpg"
-    ],
-    "caption": "Kitorang tak lupa korang yang tunggu. Sikit masa lagi.\n\nTekan notification 🔔, follow kalau belum.",
-    "card": {
-      "kind": "teaser",
-      "kicker": "",
-      "title": "Sikit masa\nlagi.",
-      "sub": "FARZ®  ·  First drop"
-    }
+    "images": [],
+    "caption": "Hujan tiap petang, jem tiap petang.\n\nKL bulan Disember memang ujian kesabaran 😮‍💨\n\nSemalam korang sampai rumah pukul berapa?"
   },
   {
     "id": "fz-93",
@@ -1249,20 +1222,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-94.jpg"
-    ],
-    "caption": "Tanda baju korang patut lepas (atau sedekah):\n\n1. Leher dah macam mulut ikan\n2. Warna dah pudar sampai tak kenal\n3. Dah setahun tak pakai langsung\n\nAlmari korang ada berapa helai? 😂",
-    "card": {
-      "kind": "list",
-      "kicker": "KEMAS ALMARI",
-      "title": "Tanda baju patut lepas",
-      "items": [
-        "Leher dah macam mulut ikan",
-        "Warna pudar sampai tak kenal",
-        "Setahun tak pakai langsung"
-      ]
-    }
+    "images": [],
+    "caption": "Tshirt hitam wash. Cetakan asap putih. FARZ kat dada.\n\nYang dah nampak sebelum ni, korang rasa sesuai pakai pergi mana?\n\nLepak mamak, jalan mall, atau terus pergi kerja?"
   },
   {
     "id": "fz-95",
@@ -1288,16 +1249,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-97.jpg"
-    ],
-    "caption": "Built for comfort. Designed to move.\n\nAyat ni bukan untuk lawa kat bio je. Tu sebab kitorang wujud: baju yang selesa, dan ikut korang bergerak.",
-    "card": {
-      "kind": "statement",
-      "kicker": "FARZ®",
-      "title": "Built for\ncomfort.\nDesigned to\nmove.",
-      "sub": "Everyday essentials."
-    }
+    "images": [],
+    "caption": "Hot take: tshirt oversized bukan untuk orang kurus je.\n\nYang penting cutting dia jatuh betul kat bahu. Bukan saiz XXL yang korang beli lebih.\n\nSetuju ke tak? 🤔"
   },
   {
     "id": "fz-98",
@@ -1314,21 +1267,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-99.jpg"
-    ],
-    "caption": "Korang selalu beli baju kat mana?\n\nKitorang nak tau korang lebih suka beli kat mana.",
-    "card": {
-      "kind": "poll",
-      "kicker": "SOALAN",
-      "title": "Korang selalu beli baju kat mana?",
-      "items": [
-        "Shopee / TikTok",
-        "Instagram / Threads",
-        "Kedai fizikal",
-        "Website brand"
-      ]
-    }
+    "images": [],
+    "caption": "Malam Sabtu. Cuti sekolah. Hujung tahun.\n\nMall penuh, kedai makan penuh, parking pun penuh 😂\n\nKorang jenis keluar jugak, atau duduk rumah order je?"
   },
   {
     "id": "fz-100",
@@ -1354,15 +1294,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-102.jpg"
-    ],
-    "caption": "Satu benda yang kitorang nak sangat: jadi baju yang korang capai selalu, bukan yang tersimpan dalam almari.\n\nKorang ada tak baju yang korang pakai sampai lusuh sebab sayang sangat?",
-    "card": {
-      "kind": "quote",
-      "kicker": "FARZ®",
-      "title": "Baju yang korang pakai selalu."
-    }
+    "images": [],
+    "caption": "Brand baju tempatan selalu kena cop 'mahal untuk local'.\n\nKitorang faham. Sebab tu kitorang tak nak cakap banyak.\n\nBila keluar nanti, korang sentuh sendiri, nilai sendiri. Deal?"
   },
   {
     "id": "fz-103",
@@ -1379,21 +1312,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-104.jpg"
-    ],
-    "caption": "Tips jemur baju musim hujan:\n\n1. Jemur dalam rumah, tempat ada angin\n2. Pasang kipas\n3. Jangan sangkut rapat-rapat\n4. Yang tebal, jemur dulu\n\nBaju tak bau hapak, korang pun tak malu 😂",
-    "card": {
-      "kind": "steps",
-      "kicker": "TIPS TENGKUJUH",
-      "title": "Jemur baju musim hujan",
-      "items": [
-        "Dalam rumah, ada angin",
-        "Pasang kipas",
-        "Jangan sangkut rapat",
-        "Yang tebal jemur dulu"
-      ]
-    }
+    "images": [],
+    "caption": "Isi tempat kosong:\n\nBaju yang paling lama aku simpan ialah ______.\n\nCerita sekali kenapa tak sanggup buang 👇"
   },
   {
     "id": "fz-105",
@@ -1419,20 +1339,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-107.jpg"
-    ],
-    "caption": "3 sebab kitorang mula FARZ:\n\n1. Penat beli baju yang cepat rosak\n2. Nak baju yang selesa untuk cuaca kita\n3. Percaya brand tempatan boleh setanding\n\nSenang. Tapi kitorang serius.",
-    "card": {
-      "kind": "list",
-      "kicker": "CERITA KITORANG",
-      "title": "3 sebab kitorang mula FARZ",
-      "items": [
-        "Penat baju cepat rosak",
-        "Selesa untuk cuaca kita",
-        "Tempatan boleh setanding"
-      ]
-    }
+    "images": [],
+    "caption": "Tinggal 11 hari je lagi 2026.\n\nBenda pertama korang buat 1 Januari nanti?\n\nA) Tidur sampai tengah hari\nB) Mula pergi gym\nC) Kemas almari\nD) Sama je macam semalam 😂"
   },
   {
     "id": "fz-108",
@@ -1449,20 +1357,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-109.jpg"
-    ],
-    "caption": "Hoodie zip ke hoodie biasa?\n\nNi debat yang tak pernah habis.",
-    "card": {
-      "kind": "poll",
-      "kicker": "KORANG PILIH",
-      "title": "Hoodie zip ke biasa?",
-      "items": [
-        "Zip",
-        "Biasa (pullover)",
-        "Tak pakai hoodie, panas"
-      ]
-    }
+    "images": [],
+    "caption": "Yang follow FARZ dari awal, terima kasih 🤝\n\nSatu soalan: apa yang korang NAK sangat ada pada baju, tapi brand lain selalu tak buat?\n\nKitorang baca semua komen."
   },
   {
     "id": "fz-110",
@@ -1488,21 +1384,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-112.jpg"
-    ],
-    "caption": "Sebelum beli baju baru, tanya diri:\n\n✔ Aku dah ada yang sama ke tak?\n✔ Aku akan pakai 10 kali?\n✔ Boleh combo dengan baju yang ada?\n✔ Kain selesa untuk cuaca kita?\n\n4 'ya', baru beli.",
-    "card": {
-      "kind": "check",
-      "kicker": "BELI BIJAK",
-      "title": "Tanya diri sebelum beli",
-      "items": [
-        "Dah ada yang sama?",
-        "Akan pakai 10 kali?",
-        "Boleh combo dengan yang ada?",
-        "Selesa cuaca kita?"
-      ]
-    }
+    "images": [],
+    "caption": "Sebelum beli baju baru, tanya diri:\n\n✔ Aku dah ada yang sama ke tak?\n✔ Aku akan pakai 10 kali?\n✔ Boleh combo dengan baju yang ada?\n✔ Kain selesa untuk cuaca kita?\n\n4 'ya', baru beli."
   },
   {
     "id": "fz-113",
@@ -1519,15 +1402,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-114.jpg"
-    ],
-    "caption": "Kitorang tak nak jadi besar cepat. Kitorang nak jadi besar betul.\n\nTerima kasih yang sabar dengan kitorang dari awal 🤝",
-    "card": {
-      "kind": "quote",
-      "kicker": "FARZ®",
-      "title": "Tak nak besar cepat. Nak besar betul."
-    }
+    "images": [],
+    "caption": "Kitorang tak nak jadi besar cepat. Kitorang nak jadi besar betul.\n\nTerima kasih yang sabar dengan kitorang dari awal 🤝"
   },
   {
     "id": "fz-115",
@@ -1553,20 +1429,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-117.jpg"
-    ],
-    "caption": "Kalau FARZ buat cap, korang nak?\n\nKitorang tengah dengar idea. Komen.",
-    "card": {
-      "kind": "poll",
-      "kicker": "IDEA",
-      "title": "Kalau FARZ buat cap?",
-      "items": [
-        "Nak!",
-        "Tshirt dulu",
-        "Hoodie dulu"
-      ]
-    }
+    "images": [],
+    "caption": "Kalau FARZ buat cap, korang nak?\n\nKitorang tengah dengar idea. Komen."
   },
   {
     "id": "fz-118",
@@ -1583,20 +1447,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-119.jpg"
-    ],
-    "caption": "Supaya baju putih kekal putih:\n\n1. Basuh asing, jangan campur warna\n2. Rendam sekejap dengan sabun basuh\n3. Jangan jemur bawah matahari terik terlalu lama\n\nTshirt putih memang ujian kesabaran 😂",
-    "card": {
-      "kind": "list",
-      "kicker": "TIPS",
-      "title": "Supaya baju putih kekal putih",
-      "items": [
-        "Basuh asing",
-        "Rendam sekejap",
-        "Jangan jemur terik terlalu lama"
-      ]
-    }
+    "images": [],
+    "caption": "Supaya baju putih kekal putih:\n\n1. Basuh asing, jangan campur warna\n2. Rendam sekejap dengan sabun basuh\n3. Jangan jemur bawah matahari terik terlalu lama\n\nTshirt putih memang ujian kesabaran 😂"
   },
   {
     "id": "fz-120",
@@ -1622,16 +1474,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-122.jpg"
-    ],
-    "caption": "Kitorang tengah siapkan sesuatu. Yang follow awal, korang tau dulu.\n\nKomen 'Nak' kalau nak kitorang bagitahu bila keluar 👇",
-    "card": {
-      "kind": "teaser",
-      "kicker": "",
-      "title": "Sesuatu\ntengah\ndisiapkan.",
-      "sub": "FARZ®  ·  First drop"
-    }
+    "images": [],
+    "caption": "Kitorang tengah siapkan sesuatu. Yang follow awal, korang tau dulu.\n\nKomen 'Nak' kalau nak kitorang bagitahu bila keluar 👇"
   },
   {
     "id": "fz-123",
@@ -1648,15 +1492,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-124.jpg"
-    ],
-    "caption": "Baju yang korang paling sayang biasanya bukan yang paling mahal. Tapi yang paling selesa.\n\nBetul tak?",
-    "card": {
-      "kind": "quote",
-      "kicker": "BETUL TAK?",
-      "title": "Baju paling sayang biasanya yang paling selesa."
-    }
+    "images": [],
+    "caption": "Baju yang korang paling sayang biasanya bukan yang paling mahal. Tapi yang paling selesa.\n\nBetul tak?"
   },
   {
     "id": "fz-125",
@@ -1682,22 +1519,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-127.jpg"
-    ],
-    "caption": "Capsule wardrobe untuk orang sibuk, 5 helai je:\n\n1. Tshirt hitam\n2. Tshirt putih\n3. Overshirt\n4. Seluar hitam\n5. Jeans\n\nCampur-campur, dah dapat 10 lebih gaya.",
-    "card": {
-      "kind": "list",
-      "kicker": "CAPSULE WARDROBE",
-      "title": "5 helai, 10 gaya",
-      "items": [
-        "Tshirt hitam",
-        "Tshirt putih",
-        "Overshirt",
-        "Seluar hitam",
-        "Jeans"
-      ]
-    }
+    "images": [],
+    "caption": "Capsule wardrobe untuk orang sibuk, 5 helai je:\n\n1. Tshirt hitam\n2. Tshirt putih\n3. Overshirt\n4. Seluar hitam\n5. Jeans\n\nCampur-campur, dah dapat 10 lebih gaya."
   },
   {
     "id": "fz-128",
@@ -1714,20 +1537,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-129.jpg"
-    ],
-    "caption": "Korang pakai baju warna gelap ke cerah?",
-    "card": {
-      "kind": "poll",
-      "kicker": "KORANG PILIH",
-      "title": "Korang team mana?",
-      "items": [
-        "Gelap selalu",
-        "Cerah selalu",
-        "Ikut mood"
-      ]
-    }
+    "images": [],
+    "caption": "Korang pakai baju warna gelap ke cerah?"
   },
   {
     "id": "fz-130",
@@ -1753,16 +1564,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-132.jpg"
-    ],
-    "caption": "FARZ masih kecil. Follower pun masih boleh kira. Tapi kitorang serius nak buat baju yang elok.\n\nTerima kasih sebab ada kat sini dari awal 🤝",
-    "card": {
-      "kind": "statement",
-      "kicker": "FARZ®",
-      "title": "Kecil lagi.\nTapi kitorang\nserius.",
-      "sub": "Terima kasih yang follow awal."
-    }
+    "images": [],
+    "caption": "FARZ masih kecil. Follower pun masih boleh kira. Tapi kitorang serius nak buat baju yang elok.\n\nTerima kasih sebab ada kat sini dari awal 🤝"
   },
   {
     "id": "fz-133",
@@ -1779,15 +1582,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-134.jpg"
-    ],
-    "caption": "Yang penting bukan berapa banyak baju dalam almari. Yang penting, berapa banyak yang korang betul-betul pakai.",
-    "card": {
-      "kind": "quote",
-      "kicker": "RENUNG",
-      "title": "Bukan berapa banyak. Berapa yang korang betul-betul pakai."
-    }
+    "images": [],
+    "caption": "Yang penting bukan berapa banyak baju dalam almari. Yang penting, berapa banyak yang korang betul-betul pakai."
   },
   {
     "id": "fz-135",
@@ -1813,21 +1609,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-137.jpg"
-    ],
-    "caption": "Checklist kemas almari hujung tahun:\n\n✔ Keluarkan semua\n✔ Asingkan: pakai, sedekah, buang\n✔ Lipat ikut jenis\n✔ Tengok apa yang betul-betul kurang\n\nBaru tau apa patut beli 2027.",
-    "card": {
-      "kind": "check",
-      "kicker": "HUJUNG TAHUN",
-      "title": "Kemas almari hujung tahun",
-      "items": [
-        "Keluarkan semua",
-        "Asing: pakai, sedekah, buang",
-        "Lipat ikut jenis",
-        "Tengok apa yang kurang"
-      ]
-    }
+    "images": [],
+    "caption": "Checklist kemas almari hujung tahun:\n\n✔ Keluarkan semua\n✔ Asingkan: pakai, sedekah, buang\n✔ Lipat ikut jenis\n✔ Tengok apa yang betul-betul kurang\n\nBaru tau apa patut beli 2027."
   },
   {
     "id": "fz-138",
@@ -1844,21 +1627,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-139.jpg"
-    ],
-    "caption": "Ok final: tshirt FARZ pertama korang nak warna apa?\n\nUndi lagi sekali, kitorang nak tengok berubah tak.",
-    "card": {
-      "kind": "poll",
-      "kicker": "UNDI LAGI",
-      "title": "Tshirt pertama, warna apa?",
-      "items": [
-        "Hitam",
-        "Putih",
-        "Kelabu",
-        "Warna lain (komen)"
-      ]
-    }
+    "images": [],
+    "caption": "Ok final: tshirt FARZ pertama korang nak warna apa?\n\nUndi lagi sekali, kitorang nak tengok berubah tak."
   },
   {
     "id": "fz-140",
@@ -1884,20 +1654,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-142.jpg"
-    ],
-    "caption": "3 benda kitorang belajar tahun ni:\n\n1. Buat brand ni lambat, dan tu tak apa\n2. Dengar orang lebih penting dari cakap banyak\n3. Follower awal tu emas\n\nTerima kasih semua 🤝",
-    "card": {
-      "kind": "list",
-      "kicker": "2026",
-      "title": "3 benda kitorang belajar 2026",
-      "items": [
-        "Lambat pun tak apa",
-        "Dengar lebih dari cakap",
-        "Follower awal tu emas"
-      ]
-    }
+    "images": [],
+    "caption": "3 benda kitorang belajar tahun ni:\n\n1. Buat brand ni lambat, dan tu tak apa\n2. Dengar orang lebih penting dari cakap banyak\n3. Follower awal tu emas\n\nTerima kasih semua 🤝"
   },
   {
     "id": "fz-143",
@@ -1914,15 +1672,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-144.jpg"
-    ],
-    "caption": "Hari biasa la yang paling banyak dalam hidup kita. Jadi pakai la baju yang selesa untuk hari biasa.",
-    "card": {
-      "kind": "quote",
-      "kicker": "FARZ®",
-      "title": "Pakai baju selesa untuk hari biasa."
-    }
+    "images": [],
+    "caption": "Hari biasa la yang paling banyak dalam hidup kita. Jadi pakai la baju yang selesa untuk hari biasa."
   },
   {
     "id": "fz-145",
@@ -1948,16 +1699,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-147.jpg"
-    ],
-    "caption": "Tahun baru, cerita baru. Kitorang tak sabar nak kongsi dengan korang.\n\nStay. Follow. Notification on 🔔",
-    "card": {
-      "kind": "teaser",
-      "kicker": "",
-      "title": "Tahun baru.\nCerita baru.",
-      "sub": "FARZ®  ·  Stay tuned"
-    }
+    "images": [],
+    "caption": "Tahun baru, cerita baru. Kitorang tak sabar nak kongsi dengan korang.\n\nStay. Follow. Notification on 🔔"
   },
   {
     "id": "fz-148",
@@ -1974,21 +1717,8 @@
     "platforms": [
       "threads"
     ],
-    "images": [
-      "fz-149.jpg"
-    ],
-    "caption": "2027 korang nak FARZ keluarkan apa dulu?",
-    "card": {
-      "kind": "poll",
-      "kicker": "UNDI",
-      "title": "2027, FARZ keluar apa dulu?",
-      "items": [
-        "Tshirt",
-        "Hoodie",
-        "Seluar",
-        "Cap"
-      ]
-    }
+    "images": [],
+    "caption": "2027 korang nak FARZ keluarkan apa dulu?"
   },
   {
     "id": "fz-150",
