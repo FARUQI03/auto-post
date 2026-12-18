@@ -1550,6 +1550,16 @@
     "hashtags_threads": []
   },
   {
+    "id": "fs-01",
+    "publish_at": "2026-12-18T13:00:00+08:00",
+    "platforms": [
+      "threads"
+    ],
+    "images": [],
+    "caption": "Klien aku belanja RM1 untuk ads, dapat balik purata RM8.51 dalam jualan.\n\nAd set paling power pulak sampai ROAS 15.72x.\n\nBukan magik. Setup betul dari awal ja. Pixel, struktur kempen, creative yang diuji.\n\nHasil penuh aku letak sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "hashtags_threads": []
+  },
+  {
     "id": "th-118",
     "publish_at": "2026-12-18T15:00:00+08:00",
     "platforms": [
@@ -1557,6 +1567,16 @@
     ],
     "images": [],
     "caption": "Nak turun berat tapi malas kira kalori?\n\nGuna cara pinggan, KKM panggil 'Suku Suku Separuh':\n• Separuh sayur dan buah\n• Suku protein (ayam, ikan, telur)\n• Suku nasi\n\nTak payah apps, tak payah timbang. Makan kat kedai mamak pun boleh buat.",
+    "hashtags_threads": []
+  },
+  {
+    "id": "fs-02",
+    "publish_at": "2026-12-18T18:30:00+08:00",
+    "platforms": [
+      "threads"
+    ],
+    "images": [],
+    "caption": "\"Ads mahal la, bajet habis je.\"\n\nAku faham. Tapi untuk sorang klien aku, kos setiap purchase cuma RM6.26. Dari satu ad set ja dapat 387 jualan.\n\nBeza dia bukan bajet besar. Beza dia setup.",
     "hashtags_threads": []
   },
   {
@@ -1600,13 +1620,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-01",
+    "id": "fs-03",
     "publish_at": "2026-12-19T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Klien aku belanja RM1 untuk ads, dapat balik purata RM8.51 dalam jualan.\n\nAd set paling power pulak sampai ROAS 15.72x.\n\nBukan magik. Setup betul dari awal ja. Pixel, struktur kempen, creative yang diuji.\n\nHasil penuh aku letak sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "caption": "Soalan jujur untuk owner bisnes:\n\nHang tau tak ads hang bulan lepas pulang berapa ringgit untuk setiap RM1?\n\nKalau tak tau, tu masalah pertama. Bukan creative, bukan bajet. Tracking.",
     "hashtags_threads": []
   },
   {
@@ -1620,13 +1640,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-02",
+    "id": "fs-04",
     "publish_at": "2026-12-19T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "\"Ads mahal la, bajet habis je.\"\n\nAku faham. Tapi untuk sorang klien aku, kos setiap purchase cuma RM6.26. Dari satu ad set ja dapat 387 jualan.\n\nBeza dia bukan bajet besar. Beza dia setup.",
+    "caption": "Orang selalu tanya aku, \"Farzscale buat apa sebenarnya?\"\n\nTiga benda ja:\n\n1. Aku run ads untuk bisnes hang\n2. Aku ajar hang setup Meta Ads sendiri\n3. Aku bina website dan ajar hang bawa trafik\n\nHang pilih mana yang sesuai. Detail sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
     "hashtags_threads": []
   },
   {
@@ -1670,13 +1690,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-03",
+    "id": "fs-05",
     "publish_at": "2026-12-20T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Soalan jujur untuk owner bisnes:\n\nHang tau tak ads hang bulan lepas pulang berapa ringgit untuk setiap RM1?\n\nKalau tak tau, tu masalah pertama. Bukan creative, bukan bajet. Tracking.",
+    "caption": "387 jualan dari satu ad set. Semua masuk melalui website.\n\nAds yang bagus perlukan tempat mendarat yang bagus. Kalau orang klik tapi landing kat page yang serabut, duit ads tu hangus.",
     "hashtags_threads": []
   },
   {
@@ -1690,13 +1710,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-04",
+    "id": "fs-06",
     "publish_at": "2026-12-20T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Orang selalu tanya aku, \"Farzscale buat apa sebenarnya?\"\n\nTiga benda ja:\n\n1. Aku run ads untuk bisnes hang\n2. Aku ajar hang setup Meta Ads sendiri\n3. Aku bina website dan ajar hang bawa trafik\n\nHang pilih mana yang sesuai. Detail sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "caption": "Pixel tak pasang betul = Meta buta.\n\nDia tak tau siapa beli, siapa tengok ja. Jadi dia tunjuk ads kat orang yang salah, dan hang bayar untuk tu.\n\nBenda pertama aku check bila ambil klien baru: pixel dengan event purchase. Selalu ada yang rosak.",
     "hashtags_threads": []
   },
   {
@@ -1740,13 +1760,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-05",
+    "id": "fs-07",
     "publish_at": "2026-12-21T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "387 jualan dari satu ad set. Semua masuk melalui website.\n\nAds yang bagus perlukan tempat mendarat yang bagus. Kalau orang klik tapi landing kat page yang serabut, duit ads tu hangus.",
+    "caption": "Aku pernah run ads sampai ROAS 15.72x untuk klien.\n\nSekarang aku buka kelas, ajar cara yang sama. Setup terus dalam akaun hang sendiri, bukan teori.\n\nHabis kelas, ads hang dah jalan.\n\nNak join? Tengok sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
     "hashtags_threads": []
   },
   {
@@ -1760,13 +1780,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-06",
+    "id": "fs-08",
     "publish_at": "2026-12-21T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Pixel tak pasang betul = Meta buta.\n\nDia tak tau siapa beli, siapa tengok ja. Jadi dia tunjuk ads kat orang yang salah, dan hang bayar untuk tu.\n\nBenda pertama aku check bila ambil klien baru: pixel dengan event purchase. Selalu ada yang rosak.",
+    "caption": "Satu silap owner bisnes buat bila mula ads:\n\nBoost post.\n\nButang boost tu senang, tapi kawalan dia sikit sangat. Nak hasil macam ROAS 8x, kena guna Ads Manager dengan objektif yang betul.",
     "hashtags_threads": []
   },
   {
@@ -1810,13 +1830,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-07",
+    "id": "fs-09",
     "publish_at": "2026-12-22T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Aku pernah run ads sampai ROAS 15.72x untuk klien.\n\nSekarang aku buka kelas, ajar cara yang sama. Setup terus dalam akaun hang sendiri, bukan teori.\n\nHabis kelas, ads hang dah jalan.\n\nNak join? Tengok sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "caption": "Hari ni aku nak tanya:\n\nHang lagi suka\nA) Bayar orang run ads untuk hang\nB) Belajar buat sendiri\n\nDua-dua aku boleh tolong. Tapi aku nak tau korang majoriti yang mana 😄",
     "hashtags_threads": []
   },
   {
@@ -1830,13 +1850,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-08",
+    "id": "fs-10",
     "publish_at": "2026-12-22T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Satu silap owner bisnes buat bila mula ads:\n\nBoost post.\n\nButang boost tu senang, tapi kawalan dia sikit sangat. Nak hasil macam ROAS 8x, kena guna Ads Manager dengan objektif yang betul.",
+    "caption": "Kenapa aku share nombor klien?\n\nSebab ramai sangat \"guru ads\" cakap pasal hasil tapi tak tunjuk apa-apa.\n\nAku tunjuk screenshot Ads Manager sebenar, dengan izin klien. ROAS purata 8.51x, CPP serendah RM6.26.\n\nTengok sendiri:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
     "hashtags_threads": []
   },
   {
@@ -1880,13 +1900,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-09",
+    "id": "fs-11",
     "publish_at": "2026-12-23T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Hari ni aku nak tanya:\n\nHang lagi suka\nA) Bayar orang run ads untuk hang\nB) Belajar buat sendiri\n\nDua-dua aku boleh tolong. Tapi aku nak tau korang majoriti yang mana 😄",
+    "caption": "Struktur kempen yang aku guna untuk klien yang dapat 387 jualan tu, simple ja:\n\n1 kempen sales\n1 ad set broad\n3 creative berbeza\n\nLepas tu biar dia belajar. Jangan kacau tiap-tiap hari.",
     "hashtags_threads": []
   },
   {
@@ -1900,13 +1920,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-10",
+    "id": "fs-12",
     "publish_at": "2026-12-23T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Kenapa aku share nombor klien?\n\nSebab ramai sangat \"guru ads\" cakap pasal hasil tapi tak tunjuk apa-apa.\n\nAku tunjuk screenshot Ads Manager sebenar, dengan izin klien. ROAS purata 8.51x, CPP serendah RM6.26.\n\nTengok sendiri:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "caption": "Benda paling susah dalam ads bukan setup.\n\nBenda paling susah ialah sabar 3-4 hari masa Meta tengah belajar, dan tak panik matikan ads awal sangat.",
     "hashtags_threads": []
   },
   {
@@ -1950,13 +1970,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-11",
+    "id": "fs-13",
     "publish_at": "2026-12-24T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Struktur kempen yang aku guna untuk klien yang dapat 387 jualan tu, simple ja:\n\n1 kempen sales\n1 ad set broad\n3 creative berbeza\n\nLepas tu biar dia belajar. Jangan kacau tiap-tiap hari.",
+    "caption": "Dalam kelas setup ads aku, kita buat sama-sama:\n\nBusiness Manager dengan Pixel\nKempen WhatsApp, lead dan jualan\nCara pilih audience dengan bajet\nCara baca hasil dan tau bila nak scale\n\nSemua dalam akaun hang. Daftar sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
     "hashtags_threads": []
   },
   {
@@ -1970,13 +1990,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-12",
+    "id": "fs-14",
     "publish_at": "2026-12-24T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Benda paling susah dalam ads bukan setup.\n\nBenda paling susah ialah sabar 3-4 hari masa Meta tengah belajar, dan tak panik matikan ads awal sangat.",
+    "caption": "Website tu bukan untuk nampak gempak.\n\nWebsite tu untuk satu benda ja: buat orang yang klik ads, beli.\n\nTajuk jelas, gambar produk, harga, butang order. Siap.",
     "hashtags_threads": []
   },
   {
@@ -2020,13 +2040,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-13",
+    "id": "fs-15",
     "publish_at": "2026-12-25T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Dalam kelas setup ads aku, kita buat sama-sama:\n\nBusiness Manager dengan Pixel\nKempen WhatsApp, lead dan jualan\nCara pilih audience dengan bajet\nCara baca hasil dan tau bila nak scale\n\nSemua dalam akaun hang. Daftar sini:\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE",
+    "caption": "Real talk: ROAS tinggi tak bermakna untung.\n\nKalau margin produk hang nipis, ROAS 3x pun boleh rugi. Kena kira dulu berapa ROAS minimum untuk bisnes hang break even.\n\nBenda ni aku ajar awal-awal dalam kelas.",
     "hashtags_threads": []
   },
   {
@@ -2040,13 +2060,13 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-14",
+    "id": "fs-16",
     "publish_at": "2026-12-25T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
     "images": [],
-    "caption": "Website tu bukan untuk nampak gempak.\n\nWebsite tu untuk satu benda ja: buat orang yang klik ads, beli.\n\nTajuk jelas, gambar produk, harga, butang order. Siap.",
+    "caption": "Ads klien aku: RM1 masuk, RM8.51 keluar (purata).\n\nNak ads bisnes hang diurus macam ni, atau nak belajar buat sendiri?\n\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE\n\nHasil berbeza ikut produk, harga dan bajet. Aku tak janji magik, aku janji setup yang betul.",
     "hashtags_threads": []
   },
   {
@@ -2070,28 +2090,8 @@
     "hashtags_threads": []
   },
   {
-    "id": "fs-15",
-    "publish_at": "2026-12-26T13:00:00+08:00",
-    "platforms": [
-      "threads"
-    ],
-    "images": [],
-    "caption": "Real talk: ROAS tinggi tak bermakna untung.\n\nKalau margin produk hang nipis, ROAS 3x pun boleh rugi. Kena kira dulu berapa ROAS minimum untuk bisnes hang break even.\n\nBenda ni aku ajar awal-awal dalam kelas.",
-    "hashtags_threads": []
-  },
-  {
-    "id": "fs-16",
-    "publish_at": "2026-12-26T18:30:00+08:00",
-    "platforms": [
-      "threads"
-    ],
-    "images": [],
-    "caption": "Ads klien aku: RM1 masuk, RM8.51 keluar (purata).\n\nNak ads bisnes hang diurus macam ni, atau nak belajar buat sendiri?\n\nhttps://claude.ai/artifact/7KfkqAgBCGNcnUScNAe4UE\n\nHasil berbeza ikut produk, harga dan bajet. Aku tak janji magik, aku janji setup yang betul.",
-    "hashtags_threads": []
-  },
-  {
     "id": "fs-17",
-    "publish_at": "2026-12-27T13:00:00+08:00",
+    "publish_at": "2026-12-26T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2101,7 +2101,7 @@
   },
   {
     "id": "fs-18",
-    "publish_at": "2026-12-27T18:30:00+08:00",
+    "publish_at": "2026-12-26T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2111,7 +2111,7 @@
   },
   {
     "id": "fs-19",
-    "publish_at": "2026-12-28T13:00:00+08:00",
+    "publish_at": "2026-12-27T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2121,7 +2121,7 @@
   },
   {
     "id": "fs-20",
-    "publish_at": "2026-12-28T18:30:00+08:00",
+    "publish_at": "2026-12-27T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2131,7 +2131,7 @@
   },
   {
     "id": "fs-21",
-    "publish_at": "2026-12-29T13:00:00+08:00",
+    "publish_at": "2026-12-28T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2141,7 +2141,7 @@
   },
   {
     "id": "fs-22",
-    "publish_at": "2026-12-29T18:30:00+08:00",
+    "publish_at": "2026-12-28T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2151,7 +2151,7 @@
   },
   {
     "id": "fs-23",
-    "publish_at": "2026-12-30T13:00:00+08:00",
+    "publish_at": "2026-12-29T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "fs-24",
-    "publish_at": "2026-12-30T18:30:00+08:00",
+    "publish_at": "2026-12-29T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2171,7 +2171,7 @@
   },
   {
     "id": "fs-25",
-    "publish_at": "2026-12-31T13:00:00+08:00",
+    "publish_at": "2026-12-30T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2181,7 +2181,7 @@
   },
   {
     "id": "fs-26",
-    "publish_at": "2026-12-31T18:30:00+08:00",
+    "publish_at": "2026-12-30T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2191,7 +2191,7 @@
   },
   {
     "id": "fs-27",
-    "publish_at": "2027-01-01T13:00:00+08:00",
+    "publish_at": "2026-12-31T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2201,7 +2201,7 @@
   },
   {
     "id": "fs-28",
-    "publish_at": "2027-01-01T18:30:00+08:00",
+    "publish_at": "2026-12-31T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2211,7 +2211,7 @@
   },
   {
     "id": "fs-29",
-    "publish_at": "2027-01-02T13:00:00+08:00",
+    "publish_at": "2027-01-01T13:00:00+08:00",
     "platforms": [
       "threads"
     ],
@@ -2221,7 +2221,7 @@
   },
   {
     "id": "fs-30",
-    "publish_at": "2027-01-02T18:30:00+08:00",
+    "publish_at": "2027-01-01T18:30:00+08:00",
     "platforms": [
       "threads"
     ],
