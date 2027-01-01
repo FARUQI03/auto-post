@@ -1,0 +1,29 @@
+name: Padam post lama sararaelebgul
+
+on:
+  schedule:
+    - cron: "40 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Semak sahaja, tak padam"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: padam-lama
+
+jobs:
+  padam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          THREADS_VITALIQ_ACCESS_TOKEN: ${{ secrets.THREADS_VITALIQ_ACCESS_TOKEN }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ]; then python3 padam_lama.py --dry-run; else python3 padam_lama.py; fi
