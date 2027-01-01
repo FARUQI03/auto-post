@@ -1,751 +1,432 @@
 {
-  "_nota": "Putaran tanpa henti. Slot pagi (07:00, 08:30) ambil dari 'pagi', slot malam (20:30, 22:00) dari 'malam', 6 slot lain dari 'siang'. Tambah post baru terus dalam senarai. Post produk (cat P) ada CTA WhatsApp. Video: letak fail dalam images/ dan tambah \"video\": \"nama.mp4\" pada item. 18 slot video sehari (6 setiap produk): video_vitaliq, video_kopi, video_seaoil. Kumpulan kosong dilangkau.",
-  "pagi": [
-    {
-      "id": "vq-01",
-      "cat": "R",
-      "caption": "Bangun pagi tangan kebas macam bukan tangan sendiri. Kena kibas-kibas dulu baru boleh pegang telefon 😅\n\nSiapa lagi kena macam ni? Angkat tangan. Kalau tak kebas la 😂",
-      "images": []
-    },
-    {
-      "id": "vq-07",
-      "cat": "T",
-      "caption": "Selamat pagi semua 😄\n\nSebelum start hari ni, buat ni 1 minit:\nGenggam tangan kuat-kuat 5 saat, lepas tu buka luas-luas. Ulang 10 kali.\n\nDarah jalan, jari pun rasa hidup sikit. Murah, tak payah bayar.",
-      "images": []
-    },
-    {
-      "id": "vq-10",
-      "cat": "R",
-      "caption": "Hujung tahun dah dekat. Azam aku simple je: tak nak lagi bangun pagi dengan tangan kebas.\n\nKorang punya azam apa? Yang realistik-realistik je 😂",
-      "images": [
-        "vq-10.jpg"
-      ]
-    },
-    {
-      "id": "p02",
-      "cat": "P",
-      "caption": "Selamat pagi! Secawan Kopi Latte Lebgul dulu sebelum mula hari ☕\n\nBadan yang selalu rasa lesu pagi-pagi, cuba tukar kopi pagi korang.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n024",
-      "cat": "T",
-      "caption": "Minum air cukup ke hari ni?\n\nBadan kurang air pun boleh buat otot rasa kejang dan tak selesa. Target 8 gelas. Letak botol depan mata, senang ingat.",
-      "images": []
-    },
-    {
-      "id": "n033",
-      "cat": "T",
-      "caption": "Jalan kaki 15 minit lepas makan malam.\n\nBukan untuk kurus je, tapi kaki pun dapat bergerak lepas seharian duduk. Ajak family sekali, boleh borak.",
-      "images": []
-    },
-    {
-      "id": "vq-13",
-      "cat": "R",
-      "caption": "Pagi ni siapa dah kena \"kaki tidur\" masa bangun? 😂\n\nOrang kampung aku panggil kaki semut. Tempat korang panggil apa?",
-      "images": []
-    },
-    {
-      "id": "n042",
-      "cat": "R",
-      "caption": "Pagi-pagi, kaki kebas, mood pun kebas 😂\n\nSemangat sikit semua. Minggu ni kita jaga badan elok-elok.",
-      "images": []
-    },
-    {
-      "id": "n045",
-      "cat": "R",
-      "caption": "Selamat pagi! Hari ni nak buat apa? Aku nak jalan pagi 15 minit dulu, lepas tu baru sarapan.",
-      "images": []
-    },
-    {
-      "id": "n056",
-      "cat": "R",
-      "caption": "Hujan pagi ni, sejuk. Tangan kaki pun cepat rasa kebas waktu sejuk.\n\nPakai stokin, minum air suam. Jaga diri semua.",
-      "images": []
-    },
-    {
-      "id": "n062",
-      "cat": "R",
-      "caption": "Selamat pagi semua ☀️\n\nSebelum bangun dari katil, gerak jari tangan dan kaki 10 kali dulu. Bagi badan 'start enjin' perlahan-lahan.",
-      "images": []
-    },
-    {
-      "id": "n063",
-      "cat": "R",
-      "caption": "Pagi ni sarapan apa? Aku telur separuh masak dengan roti. Simple, tapi ada protein dan vitamin B 😄",
-      "images": []
-    },
-    {
-      "id": "n064",
-      "cat": "R",
-      "caption": "Bangun pagi, minum segelas air kosong dulu sebelum kopi.\n\nBadan dah 7 jam tak dapat air. Bagi dia minum dulu 🙂",
-      "images": []
-    },
-    {
-      "id": "p14",
-      "cat": "P",
-      "caption": "Pagi ni dah ambil Vitaliq? Ramai customer kami ambil lepas sarapan, senang jadi rutin 😊\n\nYang belum cuba dan nak tanya dulu: WhatsApp {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n065",
-      "cat": "R",
-      "caption": "Pagi-pagi siapa dah kena 'kaki semut' masa turun katil? 🙋 Jangan terus berdiri, duduk tepi katil sekejap, gerak kaki dulu.",
-      "images": []
-    },
-    {
-      "id": "n066",
-      "cat": "R",
-      "caption": "Selamat pagi! Hari ni cuba satu benda je: setiap jam bangun dari kerusi 2 minit. Jom cabar diri.",
-      "images": []
-    },
-    {
-      "id": "n067",
-      "cat": "R",
-      "caption": "Pagi yang tenang. Doakan hari ni badan sihat, rezeki murah, dan kebas pun tak kacau 🤲",
-      "images": []
-    }
-  ],
-  "siang": [
-    {
-      "id": "vq-05",
-      "cat": "R",
-      "caption": "Soalan jujur.\n\nKebas korang selalu datang bila?\n\nA. Bangun tidur\nB. Lepas duduk lama\nC. Malam nak tidur\nD. Random, tak tentu masa\n\nKomen huruf je. Aku nak tengok mana paling ramai.",
-      "images": []
-    },
-    {
-      "id": "vq-02",
-      "cat": "T",
-      "caption": "Benda kecil yang ramai buat hari-hari tapi tak sedar boleh buat kaki kebas:\n\n1. Duduk bersila lama sangat\n2. Silang kaki masa duduk\n3. Pakai kasut ketat seharian\n4. Duduk depan laptop berjam-jam tak bangun\n\nNombor 4 tu aku rasa ramai kena 🙋",
-      "images": [
-        "vq-02.jpg"
-      ]
-    },
-    {
-      "id": "p01",
-      "cat": "P",
-      "caption": "Petang-petang mata dah layu, kerja tak habis lagi 😴\n\nAku ganti kopi biasa dengan Kopi Latte Lebgul. Sedap macam latte kedai, dan rasa lebih segar nak sambung kerja.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n068",
-      "cat": "C",
-      "caption": "Sorang customer kongsi: sebelum ni nak buat kerja rumah pun susah sebab tangan kaki kebas. Lepas 3 kotak, dia kata dah boleh buat kerja rumah dengan lebih selesa.\n\nPengalaman setiap orang lain-lain. Testimoni penuh: t.me/testimonivitaliq",
-      "images": []
-    },
-    {
-      "id": "vq-16",
-      "cat": "R",
-      "caption": "Pesanan untuk anak-anak yang mak ayah selalu mengadu kebas:\n\nJangan terus jawab \"pergi la urut\". Tanya betul-betul. Bila mula, berapa kerap, tangan ke kaki.\n\nKadang-kadang mereka cuma nak rasa ada orang ambil kisah.",
-      "images": [
-        "vq-16.jpg"
-      ]
-    },
-    {
-      "id": "vq-04",
-      "cat": "T",
-      "caption": "Kebas lepas duduk tahiyat akhir lama sikit. Nak bangun, kaki rasa macam semut berkawad 🐜\n\nTips simple: sebelum bangun, gerakkan jari kaki dan pusing buku lali perlahan dulu. Jangan terus bangun, nanti tergolek depan orang.",
-      "images": [
-        "vq-04.jpg"
-      ]
-    },
-    {
-      "id": "vq-06",
-      "cat": "S",
-      "caption": "Ramai tanya aku, Vitaliq ni apa sebenarnya.\n\nRingkas je: suplemen untuk bantu jaga kesihatan saraf. Bukan ubat, bukan magik. Untuk orang yang nak jaga dari dalam, sambil betulkan tabiat harian.\n\nNak tahu lebih, komen \"INFO\". Aku reply satu-satu.\n\nWhatsApp: {LINK_ORDER}",
-      "images": [
-        "vq-06.jpg"
-      ]
-    },
-    {
-      "id": "n069",
-      "cat": "C",
-      "caption": "Seorang makcik share, dia dah mula jogging balik selepas kotak kedua. Katanya kaki tak mencucuk macam dulu.\n\nItu pengalaman dia. Kami kongsi sebab dia sendiri izinkan 😊",
-      "images": []
-    },
-    {
-      "id": "p03",
-      "cat": "P",
-      "caption": "Siapa selalu rasa lesu, penat walaupun tak buat kerja berat? 🙋\n\nRamai customer kami minum Kopi Latte Lebgul untuk bantu rasa lebih bertenaga sepanjang hari. Rasa latte lembut, tak pahit sangat.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "vq-08",
-      "cat": "T",
-      "caption": "Bukan nak takutkan, tapi kebas yang datang dengan benda ni elok terus jumpa doktor:\n\n- Kebas sebelah badan secara tiba-tiba\n- Kebas sampai lemah, tak boleh genggam\n- Kebas berpanjangan berminggu-minggu\n\nJangan tunggu. Check dulu, baru hati tenang.",
-      "images": [
-        "vq-08.jpg"
-      ]
-    },
-    {
-      "id": "vq-19",
-      "cat": "R",
-      "caption": "Hujung minggu, ramai duduk lama kat kenduri atau majlis.\n\nIngat tips aku: sebelum bangun, gerak jari kaki dan pusing buku lali dulu 😄",
-      "images": []
-    },
-    {
-      "id": "n071",
-      "cat": "C",
-      "caption": "Ada customer jujur: dia kata kotak pertama sampai ketiga tak rasa apa sangat. Masuk kotak ke-4 baru perasan perubahan, sekarang repeat order.\n\nSebab tu kami selalu pesan: konsisten.",
-      "images": []
-    },
-    {
-      "id": "n043",
-      "cat": "R",
-      "caption": "Soalan: tangan ke kaki yang selalu kebas?\n\nKomen 'TANGAN' atau 'KAKI'. Nak tengok mana menang.",
-      "images": []
-    },
-    {
-      "id": "vq-09",
-      "cat": "T",
-      "caption": "Driver e-hailing, lori, bas. Sehari 8 ke 10 jam atas kerusi. Balik rumah kaki kanan kebas sampai lutut.\n\nRamai ingat sebab penat je. Padahal duduk lama tanpa gerak memang buat kaki \"tertidur\".\n\nKalau korang kerja macam ni: berhenti tiap 2 jam, keluar kereta, regang kaki 2 minit. Kecil, tapi badan berterima kasih.",
-      "images": []
-    },
-    {
-      "id": "p04",
-      "cat": "P",
-      "caption": "Kopi Latte Lebgul ni bukan kopi biasa.\n\nUntuk yang selalu lesu dan kurang tenaga, ia bantu badan rasa lebih segar. Bancuh air panas, siap. Senang bawa pergi office.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n072",
-      "cat": "C",
-      "caption": "Customer kerja ladang sawit, berdiri dan jalan seharian. Dia share tapak kaki rasa lebih elok, walaupun masih ada sikit sakit.\n\nKami suka testimoni jujur macam ni, tak lebih tak kurang.",
-      "images": []
-    },
-    {
-      "id": "n044",
-      "cat": "R",
-      "caption": "Siapa pernah kebas kaki sampai tak boleh bangun lepas kenduri bersila? 🙋\n\nJangan malu, satu Malaysia pernah 😂",
-      "images": []
-    },
-    {
-      "id": "vq-11",
-      "cat": "T",
-      "caption": "Benda yang orang jarang kaitkan dengan kebas:\n\nMakan.\n\nSaraf kita perlukan vitamin B (B1, B6, B12). Kalau hari-hari asyik nasi putih, roti, kuih dan mee segera, kadang-kadang tak cukup.\n\nTambah telur, ikan, kekacang, sayur hijau. Simple, tapi ramai terlepas.",
-      "images": []
-    },
-    {
-      "id": "vq-12",
-      "cat": "S",
-      "caption": "Untuk yang dah tanya harga:\n\nHarga & promo terkini, WhatsApp je.\n\nAku tak nak janji benda pelik-pelik. Ni suplemen, bukan ubat. Ia untuk yang nak bantu jaga kesihatan saraf secara konsisten, sambil jaga makan dan gerak badan.\n\nNak order atau tanya dulu: {LINK_ORDER}",
-      "images": [
-        "vq-12.jpg"
-      ]
-    },
-    {
-      "id": "n073",
-      "cat": "C",
-      "caption": "\"Dari Jun ke Oktober\", seorang kakak share perubahan dia: kaki tak sakit macam dulu, kebas pun jauh berkurang, tidur lebih lena.\n\nPengalaman peribadi dia, setiap orang lain-lain.",
-      "images": []
-    },
-    {
-      "id": "p05",
-      "cat": "P",
-      "caption": "Mak ayah selalu mengadu cepat penat? Belikan Kopi Latte Lebgul.\n\nMinum pagi, rasa lebih bertenaga nak buat kerja rumah, jalan pagi, jaga cucu 😄\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "vq-14",
-      "cat": "T",
-      "caption": "Kerja office? Cuba ni setiap jam:\n\n1. Bangun, jalan pergi pantry\n2. Pusing pergelangan tangan 10 kali\n3. Tarik jari ke belakang perlahan, tahan 10 saat\n4. Duduk balik, kaki rata atas lantai\n\nSemua 2 minit je. Bos pun tak perasan.",
-      "images": [
-        "vq-14.jpg"
-      ]
-    },
-    {
-      "id": "n047",
-      "cat": "R",
-      "caption": "Mak aku panggil kebas 'semut-semut'. Ayah aku panggil 'kaki mati'. Korang punya family panggil apa?",
-      "images": []
-    },
-    {
-      "id": "n074",
-      "cat": "C",
-      "caption": "Customer share: dulu solat kena guna kerusi. Sekarang dah boleh solat macam biasa.\n\nBaca pun rasa sebak. Alhamdulillah.",
-      "images": []
-    },
-    {
-      "id": "n049",
-      "cat": "R",
-      "caption": "Kalau kebas tu boleh cakap, agak-agak dia nak cakap apa kat kita?\n\nAku rasa: 'Bangun la, duduk dah 3 jam!' 😂",
-      "images": []
-    },
-    {
-      "id": "vq-17",
-      "cat": "T",
-      "caption": "Ramai tak tahu: orang yang ada kencing manis lebih berisiko dapat masalah saraf, terutama di kaki.\n\nKalau ada family yang diabetes, selalu tengok kaki mereka. Luka kecil pun kadang mereka tak rasa.\n\nShare dengan orang yang perlu tahu.",
-      "images": []
-    },
-    {
-      "id": "p07",
-      "cat": "P",
-      "caption": "Kebas, lenguh-lenguh lepas kerja seharian?\n\nSea Oil ni jenis spray. Spray je kat tempat yang lenguh, urut sikit. Tak payah sapu minyak sampai comot tangan 😄\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n075",
-      "cat": "C",
-      "caption": "Sorang customer kata: \"Seminggu minum, badan rasa lebih bertenaga sikit.\"\n\nTak janji semua orang sama. Tapi kalau nak baca pengalaman orang lain: t.me/testimonivitaliq",
-      "images": []
-    },
-    {
-      "id": "n050",
-      "cat": "R",
-      "caption": "Rate kebas korang hari ni 1 sampai 10.\n\n1 = takde langsung\n10 = tak rasa kaki sendiri\n\nAku 3. Okay la tu.",
-      "images": []
-    },
-    {
-      "id": "n023",
-      "cat": "T",
-      "caption": "Kasut yang betul pun boleh bantu kurang kebas kaki.\n\nPilih yang ruang jari kaki luas, tapak empuk, dan tak ketat kat buku lali. Kasut cantik tapi seksa, simpan untuk kenduri je 😂",
-      "images": []
-    },
-    {
-      "id": "vq-18",
-      "cat": "S",
-      "caption": "Kalau korang dah pernah cuba Vitaliq, aku nak dengar pengalaman korang. Elok ke tak, cerita jujur kat komen.\n\nYang belum cuba, baca komen dulu, nilai sendiri. Aku lebih suka korang beli sebab yakin, bukan sebab terpaksa 😊\n\nWhatsApp: {LINK_ORDER}",
-      "images": [
-        "vq-18.jpg"
-      ]
-    },
-    {
-      "id": "n076",
-      "cat": "C",
-      "caption": "Customer yang dulu aktif zumba dan hiking, sempat berhenti sebab kaki tak selesa. Sekarang dia share dah kembali aktif.\n\nCerita macam ni la yang buat kami terus buat kerja ni.",
-      "images": []
-    },
-    {
-      "id": "p09",
-      "cat": "P",
-      "caption": "Kenapa ramai suka Sea Oil?\n\n1. Spray, senang guna\n2. Kecil, muat dalam beg\n3. Boleh guna bila-bila: lepas kerja, lepas bersukan, lepas drive jauh\n\nUntuk yang selalu kebas dan lenguh-lenguh.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n027",
-      "cat": "T",
-      "caption": "Senaman kaki 2 minit masa tengok TV:\n\n1. Angkat hujung kaki, turunkan. 15 kali\n2. Pusing buku lali ikut jam, lawan jam. 10 kali\n3. Genggam jari kaki macam nak kutip kain. 10 kali\n\nIklan habis, senaman pun habis.",
-      "images": []
-    },
-    {
-      "id": "n051",
-      "cat": "R",
-      "caption": "Siapa yang paling risau kebas masa duduk dengar khutbah Jumaat? 😄 Ingat tips: gerak jari kaki sebelum bangun.",
-      "images": []
-    },
-    {
-      "id": "n077",
-      "cat": "C",
-      "caption": "Ada customer kata dah cuba macam-macam suplemen sebelum ni. Yang ni dia rasa paling sesuai dengan badan dia.\n\nDia sendiri cakap: badan setiap orang lain-lain. Betul tu.",
-      "images": []
-    },
-    {
-      "id": "n052",
-      "cat": "R",
-      "caption": "Cuti nanti plan apa? Kalau keluar jalan-jalan, pakai kasut selesa. Kaki kita dah kerja keras seminggu.",
-      "images": []
-    },
-    {
-      "id": "n028",
-      "cat": "T",
-      "caption": "Yang kerja berdiri lama, cashier, cikgu, tukang masak:\n\nTukar berat badan kiri kanan setiap beberapa minit, dan sesekali jengket kaki 10 kali. Kaki tak 'tidur', betis pun tak lenguh sangat.",
-      "images": []
-    },
-    {
-      "id": "p10",
-      "cat": "P",
-      "caption": "Driver, cikgu, mak-mak yang berdiri masak lama. Kaki lenguh tu biasa.\n\nSimpan Sea Oil dalam kereta atau beg. Lenguh datang, spray dan urut sekejap.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n078",
-      "cat": "C",
-      "caption": "Customer share, dia ambil setiap pagi lepas sarapan. Kebas kaki ada berkurang sikit, tapi belakang masih sakit bila jalan jauh. Dia tetap teruskan.\n\nKami hormat testimoni jujur, bukan semua cerita kena sempurna.",
-      "images": []
-    },
-    {
-      "id": "n054",
-      "cat": "R",
-      "caption": "Tag kawan yang selalu mengadu kebas tangan bila main game lama-lama 😂",
-      "images": []
-    },
-    {
-      "id": "n029",
-      "cat": "T",
-      "caption": "Bila kebas datang, jangan terus picit kuat-kuat.\n\nGoyang perlahan, gerak jari, tunggu darah jalan balik. Sabar 1 ke 2 minit, biasanya hilang sendiri.",
-      "images": []
-    },
-    {
-      "id": "vq-20",
-      "cat": "S",
-      "caption": "Kenapa aku pilih kongsi pasal Vitaliq?\n\nSebab aku tengok ramai orang sekeliling hidup dengan kebas dan anggap benda tu normal.\n\nIa suplemen, bukan pengganti doktor. Tapi untuk yang nak mula jaga saraf dari sekarang, boleh cuba. Harga & promo terkini kat WhatsApp.\n\nTanya dulu pun tak apa, DM je.\n\nWhatsApp: {LINK_ORDER}",
-      "images": [
-        "vq-20.jpg"
-      ]
-    },
-    {
-      "id": "n079",
-      "cat": "C",
-      "caption": "Seorang akak share: \"Kebas masih ada sikit, tapi rasa mencucuk dah takde, kaki pun rasa ringan.\"\n\nPerubahan kecil pun bermakna bila dah lama tanggung.",
-      "images": []
-    },
-    {
-      "id": "p11",
-      "cat": "P",
-      "caption": "Hadiah paling berguna untuk mak ayah bukan baju raya. Sea Oil spray untuk kaki tangan yang selalu lenguh 😄\n\nMurah, tapi mereka guna hari-hari.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n030",
-      "cat": "T",
-      "caption": "Kurangkan rokok dan minuman bergas. Dua-dua ni tak membantu langsung untuk peredaran darah.\n\nSusah? Ya. Tapi badan kita sorang je, takde spare 🙂",
-      "images": []
-    },
-    {
-      "id": "n055",
-      "cat": "R",
-      "caption": "Soalan jujur: korang lebih jaga makan, atau lebih jaga tidur?\n\nAku dua-dua tak berapa jaga, tengah belajar 😅",
-      "images": []
-    },
-    {
-      "id": "n081",
-      "cat": "C",
-      "caption": "Ada customer share tumit kaki dia dah tak sakit macam dulu bila bangun pagi.\n\nYang selalu sakit tumit pagi-pagi, korang faham betapa seksanya langkah pertama tu.",
-      "images": []
-    },
-    {
-      "id": "n057",
-      "cat": "R",
-      "caption": "Dulu ingat kebas ni masalah orang tua je. Rupanya budak office umur 25 pun ramai kena.\n\nKerja depan skrin 9 jam, mana tak kebas 😅",
-      "images": []
-    },
-    {
-      "id": "n031",
-      "cat": "T",
-      "caption": "Duduk kerusi kaki tergantung tak cecah lantai? Paha tertekan, kaki cepat kebas.\n\nLetak kotak atau bangku kecil bawah kaki. Benda kecil, beza besar.",
-      "images": []
-    },
-    {
-      "id": "p12",
-      "cat": "P",
-      "caption": "Vitaliq untuk siapa?\n\nUntuk yang selalu kebas tangan kaki, dan nak jaga kesihatan saraf dari dalam. Ia suplemen, diambil secara konsisten bersama gaya hidup sihat.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n082",
-      "cat": "C",
-      "caption": "Lepas habis sekotak, customer share kebas tangan dan kaki dia dah berkurang. Terus dia ambil 3 kotak untuk teruskan.\n\nPengalaman setiap orang berbeza. Testimoni: t.me/testimonivitaliq",
-      "images": []
-    },
-    {
-      "id": "n058",
-      "cat": "R",
-      "caption": "Apa satu tabiat yang korang nak ubah bulan ni untuk badan lebih sihat?\n\nKongsi, mana tahu orang lain dapat idea.",
-      "images": []
-    },
-    {
-      "id": "n032",
-      "cat": "T",
-      "caption": "Makanan yang ada vitamin B, senang cari kat pasar:\n\n- Telur\n- Ikan kembung, sardin\n- Kacang dal, kacang hijau\n- Sayur hijau gelap\n- Daging tanpa lemak\n\nLetak satu dua dalam menu setiap hari.",
-      "images": []
-    },
-    {
-      "id": "n084",
-      "cat": "S",
-      "caption": "Kenapa kami selalu pesan ambil Vitaliq secara konsisten?\n\nSebab suplemen bukan suis lampu, petik terus terang. Badan perlukan masa. Ada customer rasa perubahan minggu pertama, ada yang kotak ke-4. Sabar dan konsisten.\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n083",
-      "cat": "C",
-      "caption": "Kami ada channel Telegram khas untuk testimoni customer sebenar. Lebih 150 gambar dan cerita.\n\nBaca dulu, nilai sendiri: t.me/testimonivitaliq",
-      "images": []
-    },
-    {
-      "id": "p13",
-      "cat": "P",
-      "caption": "Ramai customer Vitaliq ambil 3 kotak untuk bagi badan masa sesuaikan diri. Pengalaman setiap orang lain-lain, tapi yang konsisten biasanya lebih nampak perubahan.\n\nNak tahu pakej terkini: WhatsApp {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n035",
-      "cat": "T",
-      "caption": "Tali jam, getah rambut kat tangan, stokin getah ketat. Semua ni boleh tekan saluran darah kalau pakai ketat sangat.\n\nLonggarkan sikit. Selesa tu penting.",
-      "images": []
-    },
-    {
-      "id": "n059",
-      "cat": "R",
-      "caption": "Rehat tengah hari! Jangan lupa bangun dari kerusi, jalan sikit, regang kaki. Makan pun jangan lupa 🍛",
-      "images": []
-    },
-    {
-      "id": "n060",
-      "cat": "R",
-      "caption": "Ramai DM tanya soalan yang sama, jadi aku jawab sini:\n\nYa, aku reply semua mesej. Lambat sikit kadang-kadang, tapi aku reply 🙏",
-      "images": []
-    },
-    {
-      "id": "n036",
-      "cat": "T",
-      "caption": "Regangan jari untuk yang menaip seharian:\n\nRapatkan tapak tangan depan dada macam nak doa, turunkan perlahan sampai rasa tarik kat pergelangan. Tahan 15 saat. Ulang 3 kali.",
-      "images": []
-    },
-    {
-      "id": "n037",
-      "cat": "T",
-      "caption": "Lepas solat duduk lama, sebelum bangun buat ni: luruskan kaki, gerak jari kaki, pusing buku lali.\n\n10 saat je. Takdelah terhuyung-hayang bangun 😄",
-      "images": []
-    },
-    {
-      "id": "n085",
-      "cat": "S",
-      "caption": "Vitaliq ni suplemen, bukan ubat.\n\nKami tak janji hilang terus. Yang kami boleh kongsi cuma pengalaman customer sebenar, dan pesan: kalau kebas teruk atau berpanjangan, jumpa doktor dulu.\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n038",
-      "cat": "T",
-      "caption": "Naik motor jauh? Berhenti rehat, regang tangan dan jari. Genggam handle lama-lama pun boleh buat tangan kebas.\n\nSampai lambat sikit tak apa, asal sampai selesa.",
-      "images": []
-    },
-    {
-      "id": "n040",
-      "cat": "T",
-      "caption": "Kalau ada family yang dah berumur, check kaki mereka sekali sekala. Kuku, luka, kulit pecah.\n\nOrang tua selalu tak nak menyusahkan anak, jadi diam je. Kita yang kena peka.",
-      "images": []
-    },
-    {
-      "id": "n041",
-      "cat": "T",
-      "caption": "Ingat: kebas yang datang tiba-tiba sebelah badan, muka senget, atau susah bercakap, itu kecemasan. Terus ke hospital, jangan tunggu.\n\nShare, mana tahu selamatkan orang.",
-      "images": []
-    },
-    {
-      "id": "n086",
-      "cat": "S",
-      "caption": "Ramai tanya: boleh ambil bila?\n\nCustomer kami ramai ambil pagi lepas sarapan, senang nak ingat dan jadi rutin. DM kalau nak tanya lebih lanjut ya.\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n087",
-      "cat": "S",
-      "caption": "Nak cuba Vitaliq tapi ragu-ragu? Normal.\n\nBaca dulu testimoni customer sebenar kat t.me/testimonivitaliq, tanya apa-apa soalan kat DM. Beli bila dah yakin.\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n088",
-      "cat": "S",
-      "caption": "Untuk anak-anak yang nak belikan untuk mak ayah:\n\nHarga & promo terkini, WhatsApp je.\n\nOrder: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n089",
-      "cat": "S",
-      "caption": "Yang nak repeat order atau nak cuba, DM atau terus ke {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n090",
-      "cat": "S",
-      "caption": "Soalan paling kerap: \"Berapa kotak patut ambil?\"\n\nRamai customer kami ambil 3 kotak sebab nak bagi masa badan sesuaikan diri. Tapi ikut bajet dan keselesaan masing-masing. DM, kita borak.\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n091",
-      "cat": "S",
-      "caption": "Gaya hidup + suplemen = kombinasi terbaik.\n\nVitaliq bantu dari dalam, tapi gerak badan, minum air dan makan seimbang tetap kena jalan. Tak ada jalan pintas 🙂\n\nWhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "p16",
-      "cat": "P",
-      "caption": "Combo yang ramai ambil:\n\n☕ Kopi Latte Lebgul untuk pagi yang lesu\n🧴 Sea Oil spray untuk lenguh-lenguh\n💊 Vitaliq untuk jaga saraf dari dalam\n\nWhatsApp untuk tanya pakej: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "p17",
-      "cat": "P",
-      "caption": "Tak pasti produk mana sesuai untuk korang atau mak ayah?\n\nWhatsApp je, cerita masalah dia, kami cadangkan yang sesuai. Tak beli pun tak apa 😊\n\n{LINK_ORDER}",
-      "images": []
-    }
-  ],
-  "malam": [
-    {
-      "id": "vq-03",
-      "cat": "R",
-      "caption": "Ramai mak ayah kita selalu cakap \"biasa la tu, dah tua\". Malam-malam urut kaki sendiri sebab kebas sampai susah nak lelap.\n\nTapi tak semua benda kita kena terima je sebab umur. Banyak benda sebenarnya boleh dijaga dari awal, dari makan, gerak badan sampai cara duduk.\n\nMak ayah korang pun macam ni?",
-      "images": []
-    },
-    {
-      "id": "n022",
-      "cat": "T",
-      "caption": "Tidur mengiring atas tangan sampai pagi, bangun tangan macam kayu 😅\n\nCuba letak bantal kecil bawah lengan atau peluk bantal panjang. Tangan tak tertindih, darah jalan elok.",
-      "images": []
-    },
-    {
-      "id": "p06",
-      "cat": "P",
-      "caption": "Esok kerja awal? Siapkan Kopi Latte Lebgul kat dapur malam ni, pagi esok tinggal bancuh ☕\n\nYang belum ada stok: WhatsApp {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n070",
-      "cat": "C",
-      "caption": "Customer dari Singapura dah masuk kotak ke-6. Katanya tidur malam lebih lena dan kaki tak bengkak macam dulu.\n\nSetiap badan lain-lain, tapi cerita macam ni buat kami semangat.",
-      "images": []
-    },
-    {
-      "id": "vq-15",
-      "cat": "R",
-      "caption": "Hot take: ramai orang lebih jaga telefon dari jaga saraf sendiri.\n\nBateri 20% terus cari charger. Tangan kebas hari-hari? \"Biasa la.\"\n\nAku pun dulu macam tu 😅",
-      "images": []
-    },
-    {
-      "id": "n025",
-      "cat": "T",
-      "caption": "Rendam kaki dalam air suam 10 minit sebelum tidur.\n\nTambah sikit garam kasar. Kaki rasa ringan, tidur pun lagi lena. Murah, boleh buat malam ni juga.",
-      "images": []
-    },
-    {
-      "id": "n080",
-      "cat": "C",
-      "caption": "Customer cerita: sebelum ni susah nak tidur sebab kaki tak selesa. Lepas beberapa hari amalkan, dia rasa tidur lebih senang.\n\nNak baca lagi cerita customer? t.me/testimonivitaliq",
-      "images": []
-    },
-    {
-      "id": "n026",
-      "cat": "T",
-      "caption": "Main telefon sambil baring, tangan angkat tinggi lama-lama. Lepas 20 minit, jari mula mencucuk.\n\nTips: sokong siku atas bantal. Atau letak telefon, tidur je la 😂",
-      "images": []
-    },
-    {
-      "id": "p08",
-      "cat": "P",
-      "caption": "Sebelum tidur, spray Sea Oil kat kaki dan betis yang lenguh, urut perlahan.\n\nRutin 2 minit, badan rasa lebih selesa nak lelap.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "vq-21",
-      "cat": "R",
-      "caption": "Soalan santai:\n\nKalau satu hari tangan kaki korang tak kebas langsung, benda pertama nak buat apa?\n\nAku: tidur mengiring lama-lama, tak payah tukar sebelah tiap 10 minit 😂",
-      "images": []
-    },
-    {
-      "id": "n046",
-      "cat": "R",
-      "caption": "Kebas ni pelik. Masa nak tidur dia datang, masa nak cerita kat doktor dia hilang 😅\n\nSiapa relate?",
-      "images": []
-    },
-    {
-      "id": "n034",
-      "cat": "T",
-      "caption": "Kalau kebas selalu datang waktu malam, check balik waktu siang: lama sangat duduk? kurang gerak? kurang minum?\n\nKadang-kadang jawapan dia ada kat rutin harian kita.",
-      "images": []
-    },
-    {
-      "id": "n048",
-      "cat": "R",
-      "caption": "Malam ni tidur awal sikit. Badan yang penat tu, rehat elok-elok.\n\nSelamat malam semua 🌙",
-      "images": []
-    },
-    {
-      "id": "n039",
-      "cat": "T",
-      "caption": "Penat sangat pun boleh buat badan rasa tak selesa, termasuk kebas-kebas.\n\nTidur cukup 7 jam. Bukan malas, tu servis badan namanya.",
-      "images": []
-    },
-    {
-      "id": "p15",
-      "cat": "P",
-      "caption": "Kebas tangan kaki sampai ganggu tidur?\n\nVitaliq ialah suplemen untuk bantu jaga kesihatan saraf. Ramai customer kami share tidur lebih lena selepas amalkan. Setiap orang lain-lain ya.\n\nNak tanya atau order, WhatsApp: {LINK_ORDER}",
-      "images": []
-    },
-    {
-      "id": "n053",
-      "cat": "R",
-      "caption": "Benda paling nikmat lepas kerja: tanggal kasut, luruskan kaki atas sofa.\n\nSetuju tak? 😌",
-      "images": []
-    },
-    {
-      "id": "n061",
-      "cat": "R",
-      "caption": "Petang-petang macam ni, best minum teh sambil luruskan kaki. Korang tengah buat apa?",
-      "images": []
-    }
-  ],
-  "video_vitaliq": [
-    {
-      "id": "vqv-1032",
-      "cat": "V",
-      "caption": "Apa sebenarnya dalam satu kotak Vitaliq? Tengok sampai habis 👀\n\nSuplemen untuk bantu jaga kesihatan saraf, untuk yang selalu kebas tangan kaki.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1032.mp4"
-    },
-    {
-      "id": "vqv-1026b",
-      "cat": "V",
-      "caption": "Pakcik ni cerita, dulu badan rasa lemah, tangan kaki tak bermaya. Dengar pengalaman dia dengan Vitaliq 👇\n\nPengalaman setiap orang lain-lain ya.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1026b.mp4"
-    },
-    {
-      "id": "vqv-1085",
-      "cat": "V",
-      "caption": "Kebas sampai tidur malam pun tak lena? Dengar pengalaman dia dalam video ni.\n\nPengalaman setiap orang lain-lain ya.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1085.mp4"
-    },
-    {
-      "id": "vqv-1026a",
-      "cat": "V",
-      "caption": "\"Sebelum ni memang la...\" Akak ni kongsi kenapa dia pilih Vitaliq untuk bantu jaga saraf.\n\nTengok sampai habis.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1026a.mp4"
-    },
-    {
-      "id": "vqv-1086",
-      "cat": "V",
-      "caption": "Satu sachet Vitaliq, apa yang ada dalam tu? Gabungan vitamin, omega dan herba.\n\nAmbil secara konsisten, bersama gaya hidup sihat.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1086.mp4"
-    },
-    {
-      "id": "vqv-1067",
-      "cat": "V",
-      "caption": "Kebas-kebas tangan, rasa tak selesa nak buat kerja harian. Pakcik ni kongsi rutin dia dengan Vitaliq, satu sachet sehari.\n\nSuplemen, diambil secara konsisten.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1067.mp4"
-    },
-    {
-      "id": "vqv-1088",
-      "cat": "V",
-      "caption": "\"Rasa macam lemau, tak larat...\" Siapa pernah rasa macam ni? 🙋\n\nDengar cerita dia dengan Vitaliq.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1088.mp4"
-    },
-    {
-      "id": "vqv-1090",
-      "cat": "V",
-      "caption": "Mencucuk, panas, kebas. Kalau korang selalu rasa tiga-tiga ni, video ni untuk korang.\n\nVitaliq, suplemen untuk bantu jaga saraf dari dalam.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1090.mp4"
-    },
-    {
-      "id": "vqv-1116",
-      "cat": "V",
-      "caption": "Mama dia selalu mengadu kebas. Ni cerita dia lepas habis kotak Vitaliq.\n\nSetiap badan lain-lain, tapi yang konsisten biasanya nampak beza.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1116.mp4"
-    },
-    {
-      "id": "vqv-1120",
-      "cat": "V",
-      "caption": "\"Rasa semut-semut kat kaki tu dah kurang.\" Pengalaman sebenar, tengok sampai habis.\n\nPengalaman setiap orang berbeza ya.\n\nNak tanya atau order Vitaliq, WhatsApp: {LINK_ORDER}",
-      "images": [],
-      "video": "vqv-1120.mp4"
-    }
-  ],
-  "video_kopi": [],
-  "video_seaoil": []
+ "_nota": "Kit Kira Kos & Harga Kuih Raya. Putaran 7 hari: pagi 2, siang 6, malam 2 sehari. Bucket video kosong = slot video tak jalan. Setiap post ada {LINK_ORDER} (info.json).",
+ "pagi": [
+  {
+   "id": "kr-01",
+   "cat": "K",
+   "caption": "Selamat pagi geng kuih Raya ☀️\n\nSebelum panaskan oven, jawab satu soalan ni dulu.\n\nKau tahu tak untung bersih untuk SEBALANG kuih kau? Bukan agak-agak. Nombor betul.\n\nKalau kau teragak-agak nak jawab, kit ni untuk kau.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-02",
+   "cat": "K",
+   "caption": "Pagi-pagi dah uli doh, tapi harga jual masih ikut harga orang sebelah?\n\nDapur dia lain. Mentega dia lain. Kos dia pun lain.\n\nKira kos kau sendiri dulu, baru letak harga.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-03",
+   "cat": "K",
+   "caption": "Checklist pagi peniaga kuih:\n\n☐ Order hari ni\n☐ Siapa dah bayar deposit\n☐ Siapa belum settle baki\n☐ Bahan yang nak kena beli\n\nKalau semua tu duduk dalam kepala, memang cepat penat. Pindahkan masuk sheet.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-04",
+   "cat": "K",
+   "caption": "Pergi kedai bakeri pagi ni? Simpan resit tu.\n\nResit tu la yang bagitahu kos sebenar kuih kau. Masukkan harga bahan dalam sheet, dia kirakan kos sebalang.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-05",
+   "cat": "K",
+   "caption": "Morning! Kau team mana?\n\nA. Tart nenas\nB. Almond London\nC. Biskut makmur\nD. Semperit\n\nKomen huruf. Yang penting, apa pun kuih kau, kos sebalang kena tahu dulu 😄\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-06",
+   "cat": "K",
+   "caption": "Azam peniaga kuih tahun ni:\n\n1. Tak ambil order tanpa deposit\n2. Tak letak harga ikut perasaan\n3. Tak lupa kira upah sendiri\n\nMana satu paling susah kau nak buat? Yang nombor 2 tu, biar sheet tolong.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-07",
+   "cat": "K",
+   "caption": "Nak start jual kuih Raya tapi tak tahu letak harga berapa?\n\nMula dengan 4 benda ni:\n- kos bahan\n- kos balang\n- kos pembungkusan\n- untung yang kau nak\n\nDah ada empat ni, harga kau dah ada asas. Tak payah teka.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-08",
+   "cat": "K",
+   "caption": "Pagi ni cuba buat satu benda je.\n\nAmbil satu resipi kuih kau. Tulis semua bahan dengan harga. Bahagi dengan jumlah balang yang jadi.\n\nItu baru kos bahan. Balang, label, gas, upah belum masuk lagi.\n\nNak cara senang, guna sheet yang dah siap.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-09",
+   "cat": "K",
+   "caption": "Bangun pagi tengok WhatsApp penuh order. Seronok kan?\n\nSampai la kena scroll balik cari siapa nak 3 balang, siapa nak 5, siapa dah transfer.\n\nSatu sheet, semua order, deposit dan baki nampak.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-10",
+   "cat": "K",
+   "caption": "Oven belum panas, kopi dah habis ☕\n\nSementara tunggu tu, apa kata susun harga kuih kau untuk musim ni? Harga bahan tahun ni tak semestinya sama dengan tahun lepas.\n\nMasuk harga baru, tengok kos baru.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-11",
+   "cat": "K",
+   "caption": "Kalau hari ni ada orang tanya \"akak, tart sebalang berapa?\", kau jawab terus atau kau diam kejap dulu?\n\nYang diam kejap tu biasanya sebab belum kira kos 😅\n\nSettlekan sekali, lepas ni jawab dengan yakin.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-12",
+   "cat": "K",
+   "caption": "Pagi yang tenang untuk peniaga kuih:\n\nSenarai order dah ada.\nSenarai barang nak beli dah ada.\nHarga dah tetap.\n\nTinggal bakar je. Kit ni bantu kau susun tiga-tiga tu.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-13",
+   "cat": "K",
+   "caption": "Hari ni nak beli barang kuih? Jangan pergi kedai dengan kosong.\n\nKira dulu order yang masuk, baru tahu berapa kilo tepung dan mentega nak angkut. Terlebih beli pun duit, terkurang pun kena patah balik.\n\nSenarai belian untuk semua order ada dalam kit ni.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-14",
+   "cat": "K",
+   "caption": "Selamat pagi untuk semua yang berniaga dari dapur rumah 🤍\n\nDapur kecil pun tetap bisnes. Jadi kira macam bisnes: kos, harga, untung, order.\n\nRM29, bayar sekali, tiada langganan.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  }
+ ],
+ "siang": [
+  {
+   "id": "kr-15",
+   "cat": "K",
+   "caption": "Jual 100 balang. Penat sebulan. Duit tetap rasa tak nampak.\n\nSelalunya bukan sebab kuih tak laku. Sebab untung sebalang tak pernah dikira betul-betul.\n\nKit ni kirakan kos, harga jual dan untung untuk setiap balang.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-16",
+   "cat": "K",
+   "caption": "Contoh kira cepat:\n\nBahan RM9\nBalang RM2\nLabel & plastik RM1\nKos = RM12\n\nJual RM15, untung RM3.\nJual RM20, untung RM8.\n\nBalang sama. Kerja sama. Beza dekat harga je. Dah tahu kos kau berapa?\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-17",
+   "cat": "K",
+   "caption": "Kos yang peniaga kuih selalu lupa nak masuk:\n\n1. Balang\n2. Label & pita\n3. Gas / elektrik\n4. Minyak pergi beli barang\n5. Upah diri sendiri\n\nNombor 5 tu paling ramai buat-buat lupa. Kau pun?\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-18",
+   "cat": "K",
+   "caption": "\"Mahalnya kak, orang lain jual RM18 je.\"\n\nKalau kau tahu kos kau, kau boleh jawab dengan tenang. Kalau tak tahu, kau terus bagi diskaun.\n\nSebab tu kena kira dulu sebelum buka order.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-19",
+   "cat": "K",
+   "caption": "Deposit bukan tanda kau tak percaya customer.\n\nDeposit tu duit beli mentega.\n\nDalam panduan kit ni ada skrip WhatsApp untuk minta deposit, jadi tak payah fikir ayat.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-20",
+   "cat": "K",
+   "caption": "Ayat minta deposit yang sopan:\n\n\"Terima kasih order ya 😊 Untuk confirm slot, boleh bagi deposit dulu. Baki masa ambil nanti.\"\n\nPendek, jelas, tak segan. Ambil la guna.\n\nBanyak lagi skrip WhatsApp ambil order dalam panduan kit ni.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-21",
+   "cat": "K",
+   "caption": "Diskaun RM2 nampak kecil kan?\n\nKalau untung kau RM5 sebalang, RM2 tu dah 40% untung kau.\n\nSebelum bagi diskaun, tengok untung dulu.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-22",
+   "cat": "K",
+   "caption": "Rekod order dalam buku, dalam WhatsApp, dalam kepala, belakang resit Shopee.\n\nLepas tu malam-malam pening cari siapa belum bayar 😭\n\nSatu tempat je: nama, order, deposit, baki.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-23",
+   "cat": "K",
+   "caption": "Kit Kira Kos & Harga Kuih Raya, apa ada dalam ni?\n\n✅ Sheet kira kos sebalang\n✅ Cadangan harga jual\n✅ Rekod order, deposit & baki\n✅ Ringkasan untung & senarai belian\n✅ Panduan PDF\n✅ Label balang boleh print\n\nRM29, bayar sekali.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-24",
+   "cat": "K",
+   "caption": "Kenapa harga kuih kau tak boleh tiru harga orang?\n\nDia beli mentega pukal. Kau beli sebuku-sebuku.\nDia dapat 30 balang satu adunan. Kau dapat 12.\n\nNampak sama atas meja, kos lain belakang dapur.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-25",
+   "cat": "K",
+   "caption": "Ramai fikir kena pandai Excel baru boleh guna sheet.\n\nYang ni kau masukkan harga bahan dari kedai kau sendiri, pilih nak untung berapa, dia cadangkan harga jual.\n\nBoleh guna Google Sheets atau Excel, kat phone pun boleh.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-26",
+   "cat": "K",
+   "caption": "Soalan jujur untuk yang jual kuih.\n\nKau letak harga macam mana?\n\nA. Ikut harga orang\nB. Ikut perasaan\nC. Kira kos betul-betul\nD. Tanya suami 😂\n\nKomen huruf. Yang A, B dan D, link kat bawah ni untuk kau.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-27",
+   "cat": "K",
+   "caption": "Label balang buat kuih nampak lagi kemas. Orang nak bagi hadiah pun yakin.\n\nTak pandai design? Dalam kit ni ada label harga, label bulat dan tag harga meja. Print, gunting, tampal.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-28",
+   "cat": "K",
+   "caption": "Harga mentega naik, tapi harga kuih kau masih harga lama.\n\nMaknanya yang tanggung kenaikan tu kau, bukan customer.\n\nTukar harga bahan dalam sheet, tengok kos sebalang jadi berapa.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-29",
+   "cat": "K",
+   "caption": "Buka order kuih Raya? Tetapkan 5 benda ni dulu:\n\n1. Jenis kuih yang kau nak jual\n2. Harga setiap balang\n3. Berapa balang kau larat buat\n4. Berapa deposit\n5. Tarikh tutup order\n\nNombor 2 tu, jangan teka.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-30",
+   "cat": "K",
+   "caption": "Jual 7 jenis kuih bukan semestinya untung lebih dari 3 jenis.\n\nKira untung setiap satu dulu. Mungkin ada yang leceh buat tapi untung dia paling nipis.\n\nLepas tu baru pilih mana nak push.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-31",
+   "cat": "K",
+   "caption": "\"Takpe la untung sikit, janji laku.\"\n\nLaku 50 balang untung RM2 = RM100.\nLaku 30 balang untung RM6 = RM180.\n\nKurang bakar, lebih dapat. Cuba kira punya kau.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-32",
+   "cat": "K",
+   "caption": "Customer batal last minute, bahan dah beli, kuih dah siap.\n\nKalau ada deposit, sekurang-kurangnya kau tak tanggung semua.\n\nRekod deposit dan baki setiap order dengan kemas, senang nak tengok mana yang belum confirm.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-33",
+   "cat": "K",
+   "caption": "Bezakan dua benda ni:\n\nDuit masuk = jualan.\nDuit tinggal lepas tolak semua kos = untung.\n\nRamai happy tengok yang pertama. Yang kedua tu la gaji kau.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-34",
+   "cat": "K",
+   "caption": "Nak cepat tahu harga kau terlalu murah?\n\nKira berapa jam kau buat satu adunan. Bahagi untung dengan jam tu.\n\nKalau dapat RM3 sejam, kau tahu la jawapannya 😅\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-35",
+   "cat": "K",
+   "caption": "Cara paling mudah kira kos bahan:\n\nTepung 1kg RM4. Guna 500g = RM2.\nMentega 250g RM10. Guna 250g = RM10.\n\nBuat macam tu untuk semua bahan, campur, bahagi jumlah balang.\n\n(Harga contoh je.) Nak auto kira, guna sheet.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-36",
+   "cat": "K",
+   "caption": "Kedai runcit ada sistem. Kedai makan ada sistem.\n\nDapur rumah kau yang buat kuih Raya pun layak ada sistem. Tak payah mahal, satu sheet yang kau faham dah cukup.\n\nRM29 sekali bayar.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-37",
+   "cat": "K",
+   "caption": "Jangan beli kit ni kalau kau buat kuih untuk makan sendiri je 😂\n\nTapi kalau kau jual, walaupun 10 balang kat kawan office, kau patut tahu 10 balang tu untung berapa.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-38",
+   "cat": "K",
+   "caption": "Order masuk dari WhatsApp, Facebook, jiran, kawan office.\n\nYang tercicir satu tu la yang akan call malam Raya 😭\n\nKumpul semua order dalam satu sheet. Ada borang order boleh print juga kalau kau suka tulis tangan.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-39",
+   "cat": "K",
+   "caption": "Customer tanya \"kalau ambil 10 balang boleh kurang?\"\n\nJangan jawab lagi. Tengok untung sebalang dulu.\n\nKalau untung RM6 dan kau kurangkan RM1, 10 balang masih untung RM50. Okay la tu.\n\nNombor bagi kau yakin nak deal.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-40",
+   "cat": "K",
+   "caption": "Berapa kau bayar diri sendiri untuk uli, bakar, susun, balut dan hantar?\n\nKalau jawapan dia \"takde\", harga kau sebenarnya belum lengkap.\n\nMasukkan upah. Kau pun pekerja dalam bisnes kau.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-41",
+   "cat": "K",
+   "caption": "Tiga harga yang kau patut tahu untuk setiap kuih:\n\n1. Harga kos (bawah ni rugi)\n2. Harga paling rendah kau sanggup\n3. Harga jual biasa\n\nBila ada tiga ni, orang nego pun kau relaks.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-42",
+   "cat": "K",
+   "caption": "Hantar mesej ni kat kawan kau yang setiap tahun jual kuih, setiap tahun cakap \"penat je, untung entah mana\".\n\nDia perlukan kalkulator, bukan semangat 😄\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-43",
+   "cat": "K",
+   "caption": "Kit ni produk digital ya.\n\nTakde barang dipos, takde kos pos. Lepas bayaran disahkan, link muat turun dihantar ke emel kau.\n\nBuka kat phone atau laptop, terus boleh isi harga bahan.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-44",
+   "cat": "K",
+   "caption": "Senarai barang kuih yang ditulis ikut ingatan selalunya jadi macam ni:\n\nTepung terlebih 3 kilo.\nTelur tak cukup.\nBalang lupa beli langsung.\n\nBiar senarai belian ikut order yang betul-betul masuk.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-45",
+   "cat": "K",
+   "caption": "Balang kaca ke balang plastik?\n\nNampak macam soal cantik je, tapi beza harga balang terus masuk dalam kos.\n\nBeza RM1.50 sebalang, 100 balang dah RM150. Kau guna yang mana?\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-46",
+   "cat": "K",
+   "caption": "Nak naikkan harga tapi takut customer lari?\n\nCuba ayat ni:\n\"Tahun ni harga ada ubah sikit sebab harga bahan naik. Saiz dan resipi masih sama ya.\"\n\nJujur je. Yang penting kau tahu kenapa harga tu naik dan berapa patut naik.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-47",
+   "cat": "K",
+   "caption": "Kuih hangus satu dulang. Kos tu siapa tanggung?\n\nKau la 😭\n\nSebab tu masa letak harga, tinggalkan ruang sikit untuk benda rosak. Harga yang terlalu ngam memang takde ruang silap.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-48",
+   "cat": "K",
+   "caption": "Ada orang jual kuih sebab minat. Ada yang jual sebab nak duit Raya lebih.\n\nDua-dua okay. Tapi dua-dua tetap kena tahu untung dia berapa.\n\nKau yang mana?\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-49",
+   "cat": "K",
+   "caption": "Kuih apa yang paling leceh nak buat tapi orang asyik nak harga murah?\n\nAku mula dulu: kuih yang kena bentuk satu-satu 😩\n\nYang leceh tu patut ada upah lebih. Masukkan dalam harga.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-50",
+   "cat": "K",
+   "caption": "Ramai tunggu lepas Raya baru kira untung. Masa tu dah tak boleh ubah apa-apa.\n\nKira sebelum buka order. Kalau harga tak kena, kau masih sempat betulkan.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-51",
+   "cat": "K",
+   "caption": "Set hadiah 3 balang ni nampak senang letak harga. Campur je kan?\n\nTapi kotak, reben, kad dan masa susun pun kos.\n\nKira set macam kau kira sebalang: semua masuk, baru letak harga.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-52",
+   "cat": "K",
+   "caption": "Kau tak perlu sistem yang canggih. Kau perlukan jawapan untuk 3 soalan ni:\n\nKos sebalang berapa?\nSiapa belum bayar?\nUntung setakat ni berapa?\n\nKit ni dibuat untuk jawab tiga-tiga.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-53",
+   "cat": "K",
+   "caption": "RM29 tu lebih kurang harga sebalang dua kuih.\n\nKalau kit ni buat kau perasan satu harga yang tersilap letak, kau sendiri boleh kira berbaloi ke tak.\n\nBayar sekali, tiada langganan.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-54",
+   "cat": "K",
+   "caption": "Borang order yang kemas kena ada:\n\n- nama & nombor phone\n- jenis kuih & kuantiti\n- deposit & baki\n- tarikh ambil / pos\n\nKurang satu, mula la sesi scroll WhatsApp. Borang siap print pun ada dalam kit ni.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-55",
+   "cat": "K",
+   "caption": "First time nak jual kuih Raya tahun ni?\n\nJangan mula dengan 10 jenis. Mula dengan satu dua yang kau paling yakin, kira kos, tetapkan harga, minta deposit.\n\nPanduan langkah demi langkah ada dalam kit ni.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-56",
+   "cat": "K",
+   "caption": "Harga RM19.90 ke RM20?\n\nDua-dua boleh. Yang tak boleh, letak RM19.90 tapi kos dah RM18 dan kau tak tahu pun 😅\n\nSettlekan kos dulu, baru main psikologi harga.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  }
+ ],
+ "malam": [
+  {
+   "id": "kr-57",
+   "cat": "K",
+   "caption": "Malam ni sebelum tidur, cuba tanya diri sendiri.\n\n\"Kalau aku jual 50 balang Raya ni, untung bersih aku berapa?\"\n\nKalau tak boleh jawab, kau tak malas. Kau cuma belum ada cara kira yang senang.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-58",
+   "cat": "K",
+   "caption": "Pukul 10 malam, dapur baru nak kemas, tepung ada kat rambut 😂\n\nLepas penat macam ni, rugi la kalau untung tak dikira betul-betul.\n\nSiapa tengah membakar malam ni, angkat tangan.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-59",
+   "cat": "K",
+   "caption": "Anak dah tidur, baru ada masa nak kira duit kuih.\n\nJangan habiskan malam dengan kalkulator dan resit bersepah. Masukkan nombor dalam sheet, rehat awal sikit.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-60",
+   "cat": "K",
+   "caption": "Kerja malam peniaga kuih: balas WhatsApp, kira order, cari siapa belum bayar.\n\nKalau baki setiap orang dah nampak dalam satu sheet, kerja yang ketiga tu jadi sekejap je.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-61",
+   "cat": "K",
+   "caption": "Ada yang jual kuih untuk duit baju Raya anak.\n\nSetiap ringgit untung tu ada tempat dia. Sebab tu jangan biar ia hilang dalam harga yang diagak-agak.\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-62",
+   "cat": "K",
+   "caption": "Cerita la sikit.\n\nApa benda paling kau menyesal masa jual kuih Raya sebelum ni?\n\nA. Harga terlalu murah\nB. Ambil order terlalu banyak\nC. Tak minta deposit\nD. Kuih habis, diri sendiri tak merasa 😂\n\nYang A dan C, kit ni boleh tolong.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-63",
+   "cat": "K",
+   "caption": "Takpe kalau tahun lepas kau tersilap letak harga.\n\nResipi pun kau cuba banyak kali sebelum jadi sedap. Harga pun sama, kena kira dan betulkan.\n\nTahun ni mula dengan nombor.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-64",
+   "cat": "K",
+   "caption": "Tugas 10 minit malam ni:\n\n1. Cari resit barang kuih\n2. Tulis harga setiap bahan\n3. Kira satu resipi dulu\n\nSatu je. Esok sambung yang lain. Nak lagi cepat, guna sheet yang dah ada formula.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-65",
+   "cat": "K",
+   "caption": "Kawan puji \"sedapnya kuih kau, jual la!\"\n\nLepas tu kau tanya \"nak jual berapa?\", semua orang senyap 😂\n\nBab sedap kau dah settle. Bab harga, biar kit ni tolong.\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-66",
+   "cat": "K",
+   "caption": "Malam-malam macam ni selalu ada yang WhatsApp \"kak, slot ada lagi tak?\"\n\nKalau order dah tersusun, kau tahu nak jawab ada ke penuh. Kalau tak, kau jawab \"ada\" dulu, menangis kemudian 😭\n\nTengok kit ni kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-67",
+   "cat": "K",
+   "caption": "Badan penat boleh rehat. Penat tapi tak tahu untung ke rugi, yang tu susah nak lelap.\n\nBagi diri kau jawapan yang jelas. Kos, harga, untung, semua dalam satu tempat.\n\nLink kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-68",
+   "cat": "K",
+   "caption": "Kau letak berapa sebalang untuk kuih paling laku kau?\n\nKomen jenis kuih dengan harga. Jom tengok beza harga setiap tempat.\n\nLepas tu kira balik kos kau, harga tu okay ke tak.\n\nDapatkan kat sini:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-69",
+   "cat": "K",
+   "caption": "Esok nak promote kuih? Siapkan 3 benda malam ni:\n\n- gambar kuih yang terang\n- harga yang dah dikira\n- ayat ambil order & deposit\n\nGambar kau ambil sendiri. Dua lagi, ada dalam kit ni.\n\nNak tengok apa ada dalam kit:\n{LINK_ORDER}",
+   "images": []
+  },
+  {
+   "id": "kr-70",
+   "cat": "K",
+   "caption": "Kuih yang sama, dapur yang sama, tangan yang sama.\n\nTapi bila harga dikira betul, penat kau berbayar.\n\nKit Kira Kos & Harga Kuih Raya, RM29 sekali bayar. Selamat malam geng dapur 🌙\n\nKit Kira Kos & Harga Kuih Raya:\n{LINK_ORDER}",
+   "images": []
+  }
+ ],
+ "video_vitaliq": [],
+ "video_kopi": [],
+ "video_seaoil": []
 }

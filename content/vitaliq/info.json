@@ -1,6 +1,5 @@
 {
-  "_nota": "Isi harga dan link order di sini. Post yang guna {HARGA} atau {LINK_ORDER} akan tunggu sampai ruang ini diisi.",
-  "HARGA": "",
-  "LINK_ORDER": "https://wa.me/601133281751?text=Saya%20nak%20order",
-  "WHATSAPP": "https://wa.me/601133281751?text=Saya%20nak%20order"
+  "_nota": "LINK_ORDER = link terus produk Kit Kira Kos & Harga Kuih Raya.",
+  "HARGA": "RM29",
+  "LINK_ORDER": "https://niagakit.farzofficial.com/products/kit-kira-kos-harga-kuih-raya-google-sheets-panduan-label-balang-1"
 }

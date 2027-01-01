@@ -1,5 +1,7 @@
 # Panduan Auto Post Threads Vitaliq (akaun kedua)
 
+> **2 Jan 2027:** akaun ni (@sararaelebgul) sekarang promote **Kit Kira Kos & Harga Kuih Raya** sahaja, 10 post teks sehari, putaran 7 hari dalam `pool.json`, link produk dalam `info.json`. Kandungan lama (Vitaliq, Kopi Latte Lebgul, Sea Oil) masih boleh diambil balik dari git. Bahagian di bawah adalah catatan lama.
+
 Akaun Threads Vitaliq berjalan dalam sistem yang sama dengan akaun Threads utama, tapi fail, gambar dan token dia berasingan. Akaun utama tak terusik.
 
 ## Apa yang dah siap
