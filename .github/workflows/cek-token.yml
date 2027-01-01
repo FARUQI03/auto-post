@@ -20,4 +20,4 @@ jobs:
           THREADS_VITALIQ_ACCESS_TOKEN: ${{ secrets.THREADS_VITALIQ_ACCESS_TOKEN }}
           THREADS_FARZ_ACCESS_TOKEN: ${{ secrets.THREADS_FARZ_ACCESS_TOKEN }}
           IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/content/images
-        run: python autopost.py --dry-run --only cek-token
+        run: python cek_token.py
